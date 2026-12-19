@@ -512,6 +512,8 @@ def run_backtest(
                     pending_exits[symbol] = "regime_left_flat"
                 elif style != "fade" and direction != pos.side:
                     pending_exits[symbol] = "direction_off"
+                elif cfg["strategy"].get("exit_on_rank") and int(getattr(bar, "rank_hold", 0) or 0) != 1:
+                    pending_exits[symbol] = "rank_off"
                 elif (
                     cfg["strategy"].get("exit_on_swing_break")
                     and (

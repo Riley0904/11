@@ -32,3 +32,11 @@ PYTHONPATH=. python3 run_naked.py
 ```
 
 结果在 `outputs_naked/`。
+
+第二轮挖掘 D1–D8 见 `PRE_REGISTER_NAKED2.md`：
+
+```bash
+PYTHONPATH=. python3 run_naked2.py
+```
+
+结果在 `outputs_naked2/`。
