@@ -24,3 +24,11 @@ PYTHONPATH=. python3 run_mine.py
 ```
 
 结果在 `outputs_mine/`。
+
+大周期方向加裸 K，负结果后按预注册换组合，见 `PRE_REGISTER_NAKED.md`：
+
+```bash
+PYTHONPATH=. python3 run_naked.py
+```
+
+结果在 `outputs_naked/`。

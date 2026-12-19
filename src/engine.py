@@ -37,6 +37,7 @@ class Pending:
     atr: float
     vol_ratio: float
     reverse: bool = False
+    stop_price: float | None = None
 
 
 @dataclass
@@ -154,6 +155,7 @@ def _open_position(
     equity: float,
     cfg: dict,
     pocket_src: dict | None = None,
+    stop_price: float | None = None,
 ) -> bool:
     if symbol in book.positions:
         return False
@@ -182,6 +184,14 @@ def _open_position(
     else:
         stop = px + stop_atr * atr
         take = px - take_atr * atr if use_take else float("-inf")
+    if stop_price is not None and np.isfinite(stop_price):
+        if side == 1 and stop_price >= px:
+            book.cash += margin + fee
+            return False
+        if side == -1 and stop_price <= px:
+            book.cash += margin + fee
+            return False
+        stop = float(stop_price)
     if cfg["strategy"].get("take_mode") == "pocket":
         window = _recent_1h_window(
             pocket_src,
@@ -428,6 +438,7 @@ def run_backtest(
                 equity_for_size,
                 open_cfg,
                 pocket_src=pocket_src,
+                stop_price=pend.stop_price,
             )
             if opened:
                 equity_for_size = _mark_equity(book, open_marks)
@@ -502,6 +513,14 @@ def run_backtest(
                 elif style != "fade" and direction != pos.side:
                     pending_exits[symbol] = "direction_off"
                 elif (
+                    cfg["strategy"].get("exit_on_swing_break")
+                    and (
+                        (pos.side == 1 and pd.notna(getattr(bar, "swing_low", np.nan)) and float(bar.close) < float(bar.swing_low))
+                        or (pos.side == -1 and pd.notna(getattr(bar, "swing_high", np.nan)) and float(bar.close) > float(bar.swing_high))
+                    )
+                ):
+                    pending_exits[symbol] = "swing_break"
+                elif (
                     style != "fade"
                     and exit_on_ema_cross
                     and ema20 is not None
@@ -519,9 +538,9 @@ def run_backtest(
                     pending_exits[symbol] = "mean_revert"
                 elif sig is not None and sig[0] == -pos.side:
                     pending_exits[symbol] = "reverse"
-                    candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=True))
+                    candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=True, stop_price=sig[3] if len(sig) > 3 else None))
             elif sig is not None:
-                candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=False))
+                candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=False, stop_price=sig[3] if len(sig) > 3 else None))
 
         next_t = int(times[i + 1]) if i + 1 < len(times) else None
         if next_t is None:
@@ -571,9 +590,11 @@ def random_direction_signals(base_signals: dict, seed: int) -> dict:
     out = {}
     for symbol, mapping in base_signals.items():
         new = {}
-        for t, (_side, atr, vol_ratio) in mapping.items():
+        for t, item in mapping.items():
+            atr, vol_ratio = item[1], item[2]
             rnd = 1 if rng.random() < 0.5 else -1
-            new[t] = (rnd, atr, vol_ratio)
+            stop = item[3] if len(item) > 3 else None
+            new[t] = (rnd, atr, vol_ratio) if stop is None else (rnd, atr, vol_ratio, stop)
         out[symbol] = new
     return out
 

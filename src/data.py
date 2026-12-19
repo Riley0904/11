@@ -244,6 +244,89 @@ def attach_daily_regime(hourly: pd.DataFrame, daily: pd.DataFrame, cfg: dict, pr
     return merged.drop(columns=["usable_from"])
 
 
+def label_design_direction(daily: pd.DataFrame, cfg: dict) -> pd.DataFrame:
+    d = daily.copy()
+    d["ema_fast"] = ema(d["close"], 20)
+    d["ema_slow"] = ema(d["close"], 50)
+    d["ema_slow_prev"] = d["ema_slow"].shift(10)
+    d["hh"] = d["high"].rolling(20, min_periods=20).max()
+    d["ll"] = d["low"].rolling(20, min_periods=20).min()
+    d["hh_prev"] = d["hh"].shift(20)
+    d["ll_prev"] = d["ll"].shift(20)
+    d["ret_5"] = d["close"] / d["close"].shift(5) - 1.0
+    long_ok = (
+        d["complete"]
+        & (d["close"] > d["ema_slow"])
+        & (d["ema_fast"] > d["ema_slow"])
+        & (d["ema_slow"] > d["ema_slow_prev"])
+        & (d["hh"] > d["hh_prev"])
+    )
+    short_ok = (
+        d["complete"]
+        & (d["close"] < d["ema_slow"])
+        & (d["ema_fast"] < d["ema_slow"])
+        & (d["ema_slow"] < d["ema_slow_prev"])
+        & (d["ll"] < d["ll_prev"])
+        & (d["ret_5"] < 0)
+    )
+    d["direction"] = 0
+    d.loc[long_ok, "direction"] = 1
+    d.loc[short_ok, "direction"] = -1
+    d["fwd_5"] = d["close"].shift(-5) / d["close"] - 1.0
+    d["fwd_20"] = d["close"].shift(-20) / d["close"] - 1.0
+    return d
+
+
+def attach_design_direction(hourly: pd.DataFrame, daily: pd.DataFrame, btc_daily: pd.DataFrame, require_btc: bool) -> pd.DataFrame:
+    own = label_design_direction(daily, {})
+    btc = label_design_direction(btc_daily, {})
+    own["usable_from"] = own["day"] + pd.Timedelta(days=1)
+    btc["usable_from"] = btc["day"] + pd.Timedelta(days=1)
+    h = hourly.copy()
+    h["dt"] = pd.to_datetime(h["open_time"], unit="ms", utc=True)
+    h["day"] = h["dt"].dt.floor("D")
+    h = h.merge(own[["usable_from", "direction"]], left_on="day", right_on="usable_from", how="left")
+    h = h.drop(columns=["usable_from"])
+    h = h.merge(
+        btc[["usable_from", "direction"]].rename(columns={"direction": "btc_direction"}),
+        left_on="day",
+        right_on="usable_from",
+        how="left",
+    )
+    h["direction"] = h["direction"].fillna(0).astype(int)
+    h["btc_direction"] = h["btc_direction"].fillna(0).astype(int)
+    if require_btc:
+        h.loc[h["direction"] != h["btc_direction"], "direction"] = 0
+    return h.drop(columns=["usable_from"])
+
+
+def add_confirmed_swings(df: pd.DataFrame, left: int = 2, right: int = 2) -> pd.DataFrame:
+    out = df.copy()
+    lows = out["low"].to_numpy()
+    highs = out["high"].to_numpy()
+    n = len(out)
+    swing_low = np.full(n, np.nan)
+    swing_high = np.full(n, np.nan)
+    last_low = np.nan
+    last_high = np.nan
+    for i in range(n):
+        pivot = i - right
+        if pivot >= left:
+            left_lows = lows[pivot - left : pivot]
+            right_lows = lows[pivot + 1 : pivot + right + 1]
+            left_highs = highs[pivot - left : pivot]
+            right_highs = highs[pivot + 1 : pivot + right + 1]
+            if lows[pivot] < left_lows.min() and lows[pivot] < right_lows.min():
+                last_low = lows[pivot]
+            if highs[pivot] > left_highs.max() and highs[pivot] > right_highs.max():
+                last_high = highs[pivot]
+        swing_low[i] = last_low
+        swing_high[i] = last_high
+    out["swing_low"] = swing_low
+    out["swing_high"] = swing_high
+    return out
+
+
 def attach_daily_direction(hourly: pd.DataFrame, daily: pd.DataFrame, cfg: dict, prefix: str = "") -> pd.DataFrame:
     st = cfg["strategy"]
     d = daily.copy()
