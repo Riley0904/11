@@ -1,0 +1,2968 @@
+{
+  "regime": {
+    "by_symbol": [
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 283,
+        "mean_raw": 0.019158447029580992,
+        "mean_signed": 0.019158447029580992,
+        "hit_rate": 0.4381625441696113
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 283,
+        "mean_raw": 0.034875942491296615,
+        "mean_signed": 0.034875942491296615,
+        "hit_rate": 0.2826855123674912
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 201,
+        "mean_raw": 0.035272632158075426,
+        "mean_signed": -0.035272632158075426,
+        "hit_rate": 0.39303482587064675
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 201,
+        "mean_raw": 0.16291411444464562,
+        "mean_signed": -0.16291411444464562,
+        "hit_rate": 0.39800995024875624
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 517,
+        "mean_raw": 0.005898865579288904,
+        "mean_signed": 0.005898865579288904,
+        "hit_rate": 0.5029013539651838
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 517,
+        "mean_raw": 0.05500242701288041,
+        "mean_signed": 0.05500242701288041,
+        "hit_rate": 0.47775628626692457
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 31,
+        "mean_raw": -0.032249114574403805,
+        "mean_signed": -0.032249114574403805,
+        "hit_rate": 0.22580645161290322
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 31,
+        "mean_raw": -0.030280130685395566,
+        "mean_signed": -0.030280130685395566,
+        "hit_rate": 0.41935483870967744
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 200,
+        "mean_raw": -0.0034014756585378884,
+        "mean_signed": 0.0034014756585378884,
+        "hit_rate": 0.595
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 185,
+        "mean_raw": -0.02621480644031059,
+        "mean_signed": 0.02621480644031059,
+        "hit_rate": 0.6810810810810811
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 193,
+        "mean_raw": -0.014165054746909801,
+        "mean_signed": -0.014165054746909801,
+        "hit_rate": 0.33678756476683935
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 193,
+        "mean_raw": -0.05576329184744736,
+        "mean_signed": -0.05576329184744736,
+        "hit_rate": 0.25906735751295334
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 314,
+        "mean_raw": 0.014083178208805424,
+        "mean_signed": 0.014083178208805424,
+        "hit_rate": 0.4171974522292994
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 314,
+        "mean_raw": 0.02844333654073145,
+        "mean_signed": 0.02844333654073145,
+        "hit_rate": 0.2961783439490446
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 401,
+        "mean_raw": 0.015983800329340603,
+        "mean_signed": -0.015983800329340603,
+        "hit_rate": 0.4937655860349127
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 386,
+        "mean_raw": 0.07226942438320287,
+        "mean_signed": -0.07226942438320287,
+        "hit_rate": 0.533678756476684
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 710,
+        "mean_raw": 0.0004448703356884096,
+        "mean_signed": 0.0004448703356884096,
+        "hit_rate": 0.45774647887323944
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 710,
+        "mean_raw": 0.0248928724494392,
+        "mean_signed": 0.0248928724494392,
+        "hit_rate": 0.4183098591549296
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 313,
+        "mean_raw": 0.023811405480658493,
+        "mean_signed": 0.023811405480658493,
+        "hit_rate": 0.4504792332268371
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 313,
+        "mean_raw": 0.0871783564083046,
+        "mean_signed": 0.0871783564083046,
+        "hit_rate": 0.4217252396166134
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 314,
+        "mean_raw": 0.0065148777138341555,
+        "mean_signed": -0.0065148777138341555,
+        "hit_rate": 0.4681528662420382
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 314,
+        "mean_raw": 0.026941447874277647,
+        "mean_signed": -0.026941447874277647,
+        "hit_rate": 0.5095541401273885
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 374,
+        "mean_raw": 0.007239322313969853,
+        "mean_signed": 0.007239322313969853,
+        "hit_rate": 0.5053475935828877
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 374,
+        "mean_raw": 0.03997402344356646,
+        "mean_signed": 0.03997402344356646,
+        "hit_rate": 0.5213903743315508
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 60,
+        "mean_raw": -0.019958475900633262,
+        "mean_signed": -0.019958475900633262,
+        "hit_rate": 0.31666666666666665
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 60,
+        "mean_raw": -0.07992010979158938,
+        "mean_signed": -0.07992010979158938,
+        "hit_rate": 0.21666666666666667
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 226,
+        "mean_raw": -0.01192008658171145,
+        "mean_signed": 0.01192008658171145,
+        "hit_rate": 0.6238938053097345
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 211,
+        "mean_raw": -0.05126500183908758,
+        "mean_signed": 0.05126500183908758,
+        "hit_rate": 0.7393364928909952
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 138,
+        "mean_raw": -0.015176317925040726,
+        "mean_signed": -0.015176317925040726,
+        "hit_rate": 0.4492753623188406
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 138,
+        "mean_raw": -0.050142498895008755,
+        "mean_signed": -0.050142498895008755,
+        "hit_rate": 0.35507246376811596
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 373,
+        "mean_raw": 0.016770673891174565,
+        "mean_signed": 0.016770673891174565,
+        "hit_rate": 0.4289544235924933
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 373,
+        "mean_raw": 0.060299246563817625,
+        "mean_signed": 0.060299246563817625,
+        "hit_rate": 0.38873994638069703
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 540,
+        "mean_raw": -0.0012004962320793758,
+        "mean_signed": 0.0012004962320793758,
+        "hit_rate": 0.5333333333333333
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 525,
+        "mean_raw": -0.0044900966771891405,
+        "mean_signed": 0.0044900966771891405,
+        "hit_rate": 0.6019047619047619
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 512,
+        "mean_raw": 0.0011976067807990321,
+        "mean_signed": 0.0011976067807990321,
+        "hit_rate": 0.490234375
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 512,
+        "mean_raw": 0.015684804531997363,
+        "mean_signed": 0.015684804531997363,
+        "hit_rate": 0.4765625
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 424,
+        "mean_raw": 0.023213172219151007,
+        "mean_signed": 0.023213172219151007,
+        "hit_rate": 0.5023584905660378
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 424,
+        "mean_raw": 0.09195447745465309,
+        "mean_signed": 0.09195447745465309,
+        "hit_rate": 0.5070754716981132
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 226,
+        "mean_raw": 0.022014766393933766,
+        "mean_signed": -0.022014766393933766,
+        "hit_rate": 0.37168141592920356
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 226,
+        "mean_raw": 0.08118525511145055,
+        "mean_signed": -0.08118525511145055,
+        "hit_rate": 0.38495575221238937
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 351,
+        "mean_raw": 0.014560797062166212,
+        "mean_signed": 0.014560797062166212,
+        "hit_rate": 0.5213675213675214
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 351,
+        "mean_raw": 0.05312925133597367,
+        "mean_signed": 0.05312925133597367,
+        "hit_rate": 0.5527065527065527
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 74,
+        "mean_raw": -0.006961387061247785,
+        "mean_signed": -0.006961387061247785,
+        "hit_rate": 0.4189189189189189
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 74,
+        "mean_raw": -0.027228566556331137,
+        "mean_signed": -0.027228566556331137,
+        "hit_rate": 0.33783783783783783
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 167,
+        "mean_raw": -0.014366685009802746,
+        "mean_signed": 0.014366685009802746,
+        "hit_rate": 0.562874251497006
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 152,
+        "mean_raw": -0.025711234161222635,
+        "mean_signed": 0.025711234161222635,
+        "hit_rate": 0.5394736842105263
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 183,
+        "mean_raw": -0.00794892778243771,
+        "mean_signed": -0.00794892778243771,
+        "hit_rate": 0.39344262295081966
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 183,
+        "mean_raw": -0.05082165010442197,
+        "mean_signed": -0.05082165010442197,
+        "hit_rate": 0.3551912568306011
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 498,
+        "mean_raw": 0.018729402366240343,
+        "mean_signed": 0.018729402366240343,
+        "hit_rate": 0.4899598393574297
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 498,
+        "mean_raw": 0.07424454722008916,
+        "mean_signed": 0.07424454722008916,
+        "hit_rate": 0.4819277108433735
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 393,
+        "mean_raw": 0.006554963889038095,
+        "mean_signed": -0.006554963889038095,
+        "hit_rate": 0.4529262086513995
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 378,
+        "mean_raw": 0.038200423446248646,
+        "mean_signed": -0.038200423446248646,
+        "hit_rate": 0.4470899470899471
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 534,
+        "mean_raw": 0.006846790233397453,
+        "mean_signed": 0.006846790233397453,
+        "hit_rate": 0.47752808988764045
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 534,
+        "mean_raw": 0.01750562780864708,
+        "mean_signed": 0.01750562780864708,
+        "hit_rate": 0.4850187265917603
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 379,
+        "mean_raw": 0.013661525402280108,
+        "mean_signed": 0.013661525402280108,
+        "hit_rate": 0.5408970976253298
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 379,
+        "mean_raw": 0.05365429338771066,
+        "mean_signed": 0.05365429338771066,
+        "hit_rate": 0.6094986807387863
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 151,
+        "mean_raw": 0.008107642108029015,
+        "mean_signed": -0.008107642108029015,
+        "hit_rate": 0.4304635761589404
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 151,
+        "mean_raw": -0.0013059307761004307,
+        "mean_signed": 0.0013059307761004307,
+        "hit_rate": 0.5099337748344371
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 471,
+        "mean_raw": 0.0050147985829382576,
+        "mean_signed": 0.0050147985829382576,
+        "hit_rate": 0.524416135881104
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 471,
+        "mean_raw": 0.03214288355866906,
+        "mean_signed": 0.03214288355866906,
+        "hit_rate": 0.6114649681528662
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 130,
+        "mean_raw": 0.0011264786895416254,
+        "mean_signed": 0.0011264786895416254,
+        "hit_rate": 0.43846153846153846
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 130,
+        "mean_raw": -0.03492881823678375,
+        "mean_signed": -0.03492881823678375,
+        "hit_rate": 0.36923076923076925
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 136,
+        "mean_raw": -0.012106880509642126,
+        "mean_signed": 0.012106880509642126,
+        "hit_rate": 0.5882352941176471
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 121,
+        "mean_raw": -0.018633048661145027,
+        "mean_signed": 0.018633048661145027,
+        "hit_rate": 0.49586776859504134
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 158,
+        "mean_raw": -0.00572404343152487,
+        "mean_signed": -0.00572404343152487,
+        "hit_rate": 0.5063291139240507
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 158,
+        "mean_raw": -0.026713020691910564,
+        "mean_signed": -0.026713020691910564,
+        "hit_rate": 0.4430379746835443
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 509,
+        "mean_raw": 0.010460039994311535,
+        "mean_signed": 0.010460039994311535,
+        "hit_rate": 0.5147347740667977
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 509,
+        "mean_raw": 0.031029923031749413,
+        "mean_signed": 0.031029923031749413,
+        "hit_rate": 0.5481335952848723
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 287,
+        "mean_raw": -0.0014713651254318746,
+        "mean_signed": 0.0014713651254318746,
+        "hit_rate": 0.5052264808362369
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 272,
+        "mean_raw": -0.009013950129373947,
+        "mean_signed": 0.009013950129373947,
+        "hit_rate": 0.5036764705882353
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 629,
+        "mean_raw": 0.0023172834187328933,
+        "mean_signed": 0.0023172834187328933,
+        "hit_rate": 0.519872813990461
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 629,
+        "mean_raw": 0.017358729549779423,
+        "mean_signed": 0.017358729549779423,
+        "hit_rate": 0.5691573926868044
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 294,
+        "mean_raw": 0.022001055637561818,
+        "mean_signed": 0.022001055637561818,
+        "hit_rate": 0.5374149659863946
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 294,
+        "mean_raw": 0.16504693869947984,
+        "mean_signed": 0.16504693869947984,
+        "hit_rate": 0.4965986394557823
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 277,
+        "mean_raw": 0.013887108820199938,
+        "mean_signed": -0.013887108820199938,
+        "hit_rate": 0.4151624548736462
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 277,
+        "mean_raw": 0.08094704350984096,
+        "mean_signed": -0.08094704350984096,
+        "hit_rate": 0.3285198555956679
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 430,
+        "mean_raw": -0.0014286122115034538,
+        "mean_signed": -0.0014286122115034538,
+        "hit_rate": 0.5
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 430,
+        "mean_raw": -0.0027514232469936146,
+        "mean_signed": -0.0027514232469936146,
+        "hit_rate": 0.4325581395348837
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 187,
+        "mean_raw": 0.06982627461323536,
+        "mean_signed": 0.06982627461323536,
+        "hit_rate": 0.5133689839572193
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 187,
+        "mean_raw": 0.2599635817543526,
+        "mean_signed": 0.2599635817543526,
+        "hit_rate": 0.5294117647058824
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 69,
+        "mean_raw": -0.04698401999571647,
+        "mean_signed": 0.04698401999571647,
+        "hit_rate": 0.7246376811594203
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 54,
+        "mean_raw": -0.00831387477366112,
+        "mean_signed": 0.00831387477366112,
+        "hit_rate": 0.6666666666666666
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 168,
+        "mean_raw": 0.051870080392101905,
+        "mean_signed": 0.051870080392101905,
+        "hit_rate": 0.6130952380952381
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 168,
+        "mean_raw": 0.10814097013266763,
+        "mean_signed": 0.10814097013266763,
+        "hit_rate": 0.6011904761904762
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 481,
+        "mean_raw": 0.04059422808756379,
+        "mean_signed": 0.04059422808756379,
+        "hit_rate": 0.5280665280665281
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 481,
+        "mean_raw": 0.20194800367091686,
+        "mean_signed": 0.20194800367091686,
+        "hit_rate": 0.5093555093555093
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 346,
+        "mean_raw": 0.0017480686806096706,
+        "mean_signed": -0.0017480686806096706,
+        "hit_rate": 0.476878612716763
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 331,
+        "mean_raw": 0.06638483931857476,
+        "mean_signed": -0.06638483931857476,
+        "hit_rate": 0.38368580060422963
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 598,
+        "mean_raw": 0.013544933536666614,
+        "mean_signed": 0.013544933536666614,
+        "hit_rate": 0.5317725752508361
+      },
+      {
+        "symbol": "ZECUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 598,
+        "mean_raw": 0.0284022926188644,
+        "mean_signed": 0.0284022926188644,
+        "hit_rate": 0.479933110367893
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 327,
+        "mean_raw": 0.027373930305781276,
+        "mean_signed": 0.027373930305781276,
+        "hit_rate": 0.5137614678899083
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 327,
+        "mean_raw": 0.11412319708004616,
+        "mean_signed": 0.11412319708004616,
+        "hit_rate": 0.6422018348623854
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 271,
+        "mean_raw": 0.014259063828556998,
+        "mean_signed": -0.014259063828556998,
+        "hit_rate": 0.5202952029520295
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 271,
+        "mean_raw": 0.028580138369747814,
+        "mean_signed": -0.028580138369747814,
+        "hit_rate": 0.6088560885608856
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 280,
+        "mean_raw": -0.003453462855719046,
+        "mean_signed": -0.003453462855719046,
+        "hit_rate": 0.40714285714285714
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 280,
+        "mean_raw": 0.015577933587558596,
+        "mean_signed": 0.015577933587558596,
+        "hit_rate": 0.375
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 62,
+        "mean_raw": -0.04235561327121375,
+        "mean_signed": -0.04235561327121375,
+        "hit_rate": 0.3225806451612903
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 62,
+        "mean_raw": -0.11494249112162921,
+        "mean_signed": -0.11494249112162921,
+        "hit_rate": 0.20967741935483872
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 190,
+        "mean_raw": -0.012883664563319767,
+        "mean_signed": 0.012883664563319767,
+        "hit_rate": 0.5894736842105263
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 175,
+        "mean_raw": -0.04126633936680227,
+        "mean_signed": 0.04126633936680227,
+        "hit_rate": 0.6114285714285714
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 172,
+        "mean_raw": -0.005058578198605599,
+        "mean_signed": -0.005058578198605599,
+        "hit_rate": 0.4011627906976744
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 172,
+        "mean_raw": -0.0327418523309986,
+        "mean_signed": -0.0327418523309986,
+        "hit_rate": 0.37790697674418605
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 389,
+        "mean_raw": 0.016260224131555853,
+        "mean_signed": 0.016260224131555853,
+        "hit_rate": 0.4832904884318766
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 389,
+        "mean_raw": 0.07761401284224702,
+        "mean_signed": 0.07761401284224702,
+        "hit_rate": 0.5732647814910026
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 461,
+        "mean_raw": 0.003072256031471131,
+        "mean_signed": -0.003072256031471131,
+        "hit_rate": 0.5488069414316703
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 446,
+        "mean_raw": 0.0011740092130297346,
+        "mean_signed": -0.0011740092130297346,
+        "hit_rate": 0.6098654708520179
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 452,
+        "mean_raw": -0.004064258959649328,
+        "mean_signed": -0.004064258959649328,
+        "hit_rate": 0.40486725663716816
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 452,
+        "mean_raw": -0.0028092415849897243,
+        "mean_signed": -0.0028092415849897243,
+        "hit_rate": 0.37610619469026546
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 261,
+        "mean_raw": 0.014522870822063383,
+        "mean_signed": 0.014522870822063383,
+        "hit_rate": 0.47126436781609193
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 261,
+        "mean_raw": 0.046476828677906874,
+        "mean_signed": 0.046476828677906874,
+        "hit_rate": 0.44061302681992337
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 259,
+        "mean_raw": 0.022307555454589012,
+        "mean_signed": -0.022307555454589012,
+        "hit_rate": 0.4555984555984556
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 259,
+        "mean_raw": 0.1001087721286271,
+        "mean_signed": -0.1001087721286271,
+        "hit_rate": 0.4362934362934363
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 481,
+        "mean_raw": 0.0030250004726392263,
+        "mean_signed": 0.0030250004726392263,
+        "hit_rate": 0.4490644490644491
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 481,
+        "mean_raw": 0.011652667372289035,
+        "mean_signed": 0.011652667372289035,
+        "hit_rate": 0.4365904365904366
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 58,
+        "mean_raw": -0.02748050933306443,
+        "mean_signed": -0.02748050933306443,
+        "hit_rate": 0.2413793103448276
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 58,
+        "mean_raw": -0.03543012646339856,
+        "mean_signed": -0.03543012646339856,
+        "hit_rate": 0.39655172413793105
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 223,
+        "mean_raw": -0.019260811815525053,
+        "mean_signed": 0.019260811815525053,
+        "hit_rate": 0.6053811659192825
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 208,
+        "mean_raw": -0.07208964457821163,
+        "mean_signed": 0.07208964457821163,
+        "hit_rate": 0.6490384615384616
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 143,
+        "mean_raw": -0.0070753865239876,
+        "mean_signed": -0.0070753865239876,
+        "hit_rate": 0.42657342657342656
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 143,
+        "mean_raw": -0.0627547713870137,
+        "mean_signed": -0.0627547713870137,
+        "hit_rate": 0.3706293706293706
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 319,
+        "mean_raw": 0.006885892612040144,
+        "mean_signed": 0.006885892612040144,
+        "hit_rate": 0.42946708463949845
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 319,
+        "mean_raw": 0.031584655015851344,
+        "mean_signed": 0.031584655015851344,
+        "hit_rate": 0.43260188087774293
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 482,
+        "mean_raw": 0.0030757174852208843,
+        "mean_signed": -0.0030757174852208843,
+        "hit_rate": 0.524896265560166
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 467,
+        "mean_raw": 0.023412261047208567,
+        "mean_signed": -0.023412261047208567,
+        "hit_rate": 0.5310492505353319
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 624,
+        "mean_raw": 0.00071032845257891,
+        "mean_signed": 0.00071032845257891,
+        "hit_rate": 0.4439102564102564
+      },
+      {
+        "symbol": "ADAUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 624,
+        "mean_raw": -0.005399037343384509,
+        "mean_signed": -0.005399037343384509,
+        "hit_rate": 0.421474358974359
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 349,
+        "mean_raw": 0.014835986425527395,
+        "mean_signed": 0.014835986425527395,
+        "hit_rate": 0.4871060171919771
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 349,
+        "mean_raw": 0.05447707990266713,
+        "mean_signed": 0.05447707990266713,
+        "hit_rate": 0.5300859598853869
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 308,
+        "mean_raw": -0.0017540033913007944,
+        "mean_signed": 0.0017540033913007944,
+        "hit_rate": 0.5
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 308,
+        "mean_raw": -0.006416431525847301,
+        "mean_signed": 0.006416431525847301,
+        "hit_rate": 0.6038961038961039
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 344,
+        "mean_raw": 0.008236769259046007,
+        "mean_signed": 0.008236769259046007,
+        "hit_rate": 0.4796511627906977
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 344,
+        "mean_raw": 0.029844679006595504,
+        "mean_signed": 0.029844679006595504,
+        "hit_rate": 0.4622093023255814
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 90,
+        "mean_raw": 0.028834781086044182,
+        "mean_signed": 0.028834781086044182,
+        "hit_rate": 0.5111111111111111
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 90,
+        "mean_raw": 0.0952462162950069,
+        "mean_signed": 0.0952462162950069,
+        "hit_rate": 0.5444444444444444
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 170,
+        "mean_raw": -0.017865406090601447,
+        "mean_signed": 0.017865406090601447,
+        "hit_rate": 0.611764705882353
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 155,
+        "mean_raw": 0.0038465830514058746,
+        "mean_signed": -0.0038465830514058746,
+        "hit_rate": 0.432258064516129
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 164,
+        "mean_raw": 0.004353368942623129,
+        "mean_signed": 0.004353368942623129,
+        "hit_rate": 0.4268292682926829
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 164,
+        "mean_raw": -0.030294990252622334,
+        "mean_signed": -0.030294990252622334,
+        "hit_rate": 0.36585365853658536
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 439,
+        "mean_raw": 0.017705898770508058,
+        "mean_signed": 0.017705898770508058,
+        "hit_rate": 0.4920273348519362
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 439,
+        "mean_raw": 0.06283521720405796,
+        "mean_signed": 0.06283521720405796,
+        "hit_rate": 0.5330296127562643
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 478,
+        "mean_raw": -0.007484000167202703,
+        "mean_signed": 0.007484000167202703,
+        "hit_rate": 0.5397489539748954
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 463,
+        "mean_raw": -0.002980649107976366,
+        "mean_signed": 0.002980649107976366,
+        "hit_rate": 0.5464362850971922
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 508,
+        "mean_raw": 0.0069830730939016115,
+        "mean_signed": 0.0069830730939016115,
+        "hit_rate": 0.4625984251968504
+      },
+      {
+        "symbol": "UNIUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 508,
+        "mean_raw": 0.010429510190627546,
+        "mean_signed": 0.010429510190627546,
+        "hit_rate": 0.4311023622047244
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 42,
+        "mean_raw": -0.018021911784424336,
+        "mean_signed": -0.018021911784424336,
+        "hit_rate": 0.4523809523809524
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 42,
+        "mean_raw": -0.007518733711594233,
+        "mean_signed": -0.007518733711594233,
+        "hit_rate": 0.42857142857142855
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 0,
+        "mean_raw": null,
+        "mean_signed": null,
+        "hit_rate": null
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 0,
+        "mean_raw": null,
+        "mean_signed": null,
+        "hit_rate": null
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 78,
+        "mean_raw": 0.03735076187242896,
+        "mean_signed": 0.03735076187242896,
+        "hit_rate": 0.6282051282051282
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 78,
+        "mean_raw": 0.057767262104783425,
+        "mean_signed": 0.057767262104783425,
+        "hit_rate": 0.6282051282051282
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 176,
+        "mean_raw": 0.006698846674528373,
+        "mean_signed": 0.006698846674528373,
+        "hit_rate": 0.4602272727272727
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 176,
+        "mean_raw": 0.026226608507829898,
+        "mean_signed": 0.026226608507829898,
+        "hit_rate": 0.5227272727272727
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 117,
+        "mean_raw": 0.02445831678254952,
+        "mean_signed": -0.02445831678254952,
+        "hit_rate": 0.4700854700854701
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 102,
+        "mean_raw": 0.061073864316936316,
+        "mean_signed": -0.061073864316936316,
+        "hit_rate": 0.5196078431372549
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 131,
+        "mean_raw": -0.0007688571669104484,
+        "mean_signed": -0.0007688571669104484,
+        "hit_rate": 0.4122137404580153
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 131,
+        "mean_raw": 0.04493627598984644,
+        "mean_signed": 0.04493627598984644,
+        "hit_rate": 0.46564885496183206
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 218,
+        "mean_raw": 0.001936131742069597,
+        "mean_signed": 0.001936131742069597,
+        "hit_rate": 0.45871559633027525
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 218,
+        "mean_raw": 0.019725212300417908,
+        "mean_signed": 0.019725212300417908,
+        "hit_rate": 0.5045871559633027
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 117,
+        "mean_raw": 0.02445831678254952,
+        "mean_signed": -0.02445831678254952,
+        "hit_rate": 0.4700854700854701
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 102,
+        "mean_raw": 0.061073864316936316,
+        "mean_signed": -0.061073864316936316,
+        "hit_rate": 0.5196078431372549
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 209,
+        "mean_raw": 0.013457603527197087,
+        "mean_signed": 0.013457603527197087,
+        "hit_rate": 0.49282296650717705
+      },
+      {
+        "symbol": "HYPEUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 209,
+        "mean_raw": 0.049724873678674605,
+        "mean_signed": 0.049724873678674605,
+        "hit_rate": 0.5263157894736842
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 352,
+        "mean_raw": 0.013690707914273433,
+        "mean_signed": 0.013690707914273433,
+        "hit_rate": 0.4772727272727273
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 352,
+        "mean_raw": 0.05125100624674366,
+        "mean_signed": 0.05125100624674366,
+        "hit_rate": 0.4375
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 258,
+        "mean_raw": 0.010320958830304065,
+        "mean_signed": -0.010320958830304065,
+        "hit_rate": 0.4844961240310077
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 258,
+        "mean_raw": 0.02281179289319765,
+        "mean_signed": -0.02281179289319765,
+        "hit_rate": 0.4883720930232558
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 391,
+        "mean_raw": 0.010528996009663063,
+        "mean_signed": 0.010528996009663063,
+        "hit_rate": 0.5140664961636828
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 391,
+        "mean_raw": 0.04818419696712458,
+        "mean_signed": 0.04818419696712458,
+        "hit_rate": 0.5728900255754475
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 93,
+        "mean_raw": 0.016663899093900102,
+        "mean_signed": 0.016663899093900102,
+        "hit_rate": 0.44086021505376344
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 93,
+        "mean_raw": 0.03384301115228846,
+        "mean_signed": 0.03384301115228846,
+        "hit_rate": 0.5376344086021505
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 144,
+        "mean_raw": -0.018827551449225877,
+        "mean_signed": 0.018827551449225877,
+        "hit_rate": 0.5763888888888888
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 129,
+        "mean_raw": -0.06444201741748815,
+        "mean_signed": 0.06444201741748815,
+        "hit_rate": 0.7209302325581395
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 187,
+        "mean_raw": -0.010835602553433866,
+        "mean_signed": -0.010835602553433866,
+        "hit_rate": 0.47058823529411764
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 187,
+        "mean_raw": -0.030348501792457846,
+        "mean_signed": -0.030348501792457846,
+        "hit_rate": 0.46524064171123
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 445,
+        "mean_raw": 0.014312071464172939,
+        "mean_signed": 0.014312071464172939,
+        "hit_rate": 0.4696629213483146
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 445,
+        "mean_raw": 0.04761293086745303,
+        "mean_signed": 0.04761293086745303,
+        "hit_rate": 0.4584269662921348
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 402,
+        "mean_raw": -0.00012029858325889767,
+        "mean_signed": 0.00012029858325889767,
+        "hit_rate": 0.5174129353233831
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 387,
+        "mean_raw": -0.006272810543697612,
+        "mean_signed": 0.006272810543697612,
+        "hit_rate": 0.5658914728682171
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 578,
+        "mean_raw": 0.003616920003955234,
+        "mean_signed": 0.003616920003955234,
+        "hit_rate": 0.5
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 578,
+        "mean_raw": 0.022776559133142034,
+        "mean_signed": 0.022776559133142034,
+        "hit_rate": 0.5380622837370242
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 412,
+        "mean_raw": 0.009269674933555768,
+        "mean_signed": 0.009269674933555768,
+        "hit_rate": 0.5169902912621359
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 412,
+        "mean_raw": 0.03248884771716056,
+        "mean_signed": 0.03248884771716056,
+        "hit_rate": 0.5145631067961165
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 220,
+        "mean_raw": -5.561975376067982e-05,
+        "mean_signed": 5.561975376067982e-05,
+        "hit_rate": 0.41818181818181815
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 220,
+        "mean_raw": -0.017608420670638735,
+        "mean_signed": 0.017608420670638735,
+        "hit_rate": 0.6772727272727272
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 369,
+        "mean_raw": 0.013794168802490374,
+        "mean_signed": 0.013794168802490374,
+        "hit_rate": 0.5447154471544715
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 369,
+        "mean_raw": 0.0647189165379174,
+        "mean_signed": 0.0647189165379174,
+        "hit_rate": 0.5799457994579946
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 99,
+        "mean_raw": 0.004803941920084238,
+        "mean_signed": 0.004803941920084238,
+        "hit_rate": 0.45454545454545453
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 99,
+        "mean_raw": 0.030993684086199735,
+        "mean_signed": 0.030993684086199735,
+        "hit_rate": 0.5252525252525253
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 150,
+        "mean_raw": -0.030581055712862966,
+        "mean_signed": 0.030581055712862966,
+        "hit_rate": 0.7266666666666667
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 135,
+        "mean_raw": -0.07882800161178903,
+        "mean_signed": 0.07882800161178903,
+        "hit_rate": 0.6962962962962963
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 175,
+        "mean_raw": 0.002701176755026352,
+        "mean_signed": 0.002701176755026352,
+        "hit_rate": 0.4742857142857143
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 175,
+        "mean_raw": -0.02902625129292941,
+        "mean_signed": -0.02902625129292941,
+        "hit_rate": 0.4857142857142857
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 511,
+        "mean_raw": 0.008404493782217838,
+        "mean_signed": 0.008404493782217838,
+        "hit_rate": 0.5048923679060665
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 511,
+        "mean_raw": 0.03219917805088831,
+        "mean_signed": 0.03219917805088831,
+        "hit_rate": 0.5166340508806262
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 370,
+        "mean_raw": -0.012430796493937279,
+        "mean_signed": 0.012430796493937279,
+        "hit_rate": 0.5432432432432432
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 355,
+        "mean_raw": -0.040889106380653635,
+        "mean_signed": 0.040889106380653635,
+        "hit_rate": 0.6845070422535211
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 544,
+        "mean_raw": 0.010225651140162795,
+        "mean_signed": 0.010225651140162795,
+        "hit_rate": 0.5220588235294118
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 544,
+        "mean_raw": 0.03456192320997956,
+        "mean_signed": 0.03456192320997956,
+        "hit_rate": 0.5496323529411765
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 475,
+        "mean_raw": 0.008265029676960196,
+        "mean_signed": 0.008265029676960196,
+        "hit_rate": 0.5052631578947369
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 475,
+        "mean_raw": 0.045133884004634445,
+        "mean_signed": 0.045133884004634445,
+        "hit_rate": 0.5431578947368421
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 161,
+        "mean_raw": 0.017937949096249847,
+        "mean_signed": -0.017937949096249847,
+        "hit_rate": 0.36024844720496896
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 161,
+        "mean_raw": 0.048765723048114884,
+        "mean_signed": -0.048765723048114884,
+        "hit_rate": 0.36024844720496896
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 365,
+        "mean_raw": 0.01207730589683747,
+        "mean_signed": 0.01207730589683747,
+        "hit_rate": 0.5753424657534246
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 365,
+        "mean_raw": 0.03839427022591892,
+        "mean_signed": 0.03839427022591892,
+        "hit_rate": 0.6219178082191781
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 103,
+        "mean_raw": -0.0007842286808576347,
+        "mean_signed": -0.0007842286808576347,
+        "hit_rate": 0.4563106796116505
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 103,
+        "mean_raw": -0.028317143075129943,
+        "mean_signed": -0.028317143075129943,
+        "hit_rate": 0.3883495145631068
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 150,
+        "mean_raw": -0.018400048335987344,
+        "mean_signed": 0.018400048335987344,
+        "hit_rate": 0.6066666666666667
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 135,
+        "mean_raw": -0.03677318992744478,
+        "mean_signed": 0.03677318992744478,
+        "hit_rate": 0.6888888888888889
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 171,
+        "mean_raw": 0.0006445012971481456,
+        "mean_signed": 0.0006445012971481456,
+        "hit_rate": 0.4327485380116959
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 171,
+        "mean_raw": -0.00988439462536519,
+        "mean_signed": -0.00988439462536519,
+        "hit_rate": 0.4502923976608187
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 578,
+        "mean_raw": 0.006652445575134527,
+        "mean_signed": 0.006652445575134527,
+        "hit_rate": 0.49653979238754326
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 578,
+        "mean_raw": 0.03204486014785982,
+        "mean_signed": 0.03204486014785982,
+        "hit_rate": 0.5155709342560554
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 311,
+        "mean_raw": 0.00041158377523512754,
+        "mean_signed": -0.00041158377523512754,
+        "hit_rate": 0.4790996784565916
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 296,
+        "mean_raw": 0.009753043143721121,
+        "mean_signed": -0.009753043143721121,
+        "hit_rate": 0.5101351351351351
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 536,
+        "mean_raw": 0.00842989995178733,
+        "mean_signed": 0.00842989995178733,
+        "hit_rate": 0.5298507462686567
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 536,
+        "mean_raw": 0.02299193498418462,
+        "mean_signed": 0.02299193498418462,
+        "hit_rate": 0.5671641791044776
+      }
+    ],
+    "pooled": [
+      {
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 3436,
+        "mean_signed": 0.017509907640048422
+      },
+      {
+        "sample": "in_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 3436,
+        "mean_signed": 0.07118026896151781
+      },
+      {
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 2485,
+        "mean_signed": -0.012448286567646615
+      },
+      {
+        "sample": "in_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 2485,
+        "mean_signed": -0.0464736713821244
+      },
+      {
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 4086,
+        "mean_signed": 0.006866734240614657
+      },
+      {
+        "sample": "in_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 4086,
+        "mean_signed": 0.035108067685284454
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 1060,
+        "mean_signed": 0.011387853252912835
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 1060,
+        "mean_signed": 0.0439113909382812
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 1792,
+        "mean_signed": 0.013883249589387251
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 1627,
+        "mean_signed": 0.03480246569784728
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 1812,
+        "mean_signed": -0.0007148133725337248
+      },
+      {
+        "sample": "out_of_sample",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 1812,
+        "mean_signed": -0.02068285728349814
+      },
+      {
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_5",
+        "n": 4496,
+        "mean_signed": 0.016066540724931938
+      },
+      {
+        "sample": "full",
+        "regime": "long",
+        "horizon": "fwd_20",
+        "n": 4496,
+        "mean_signed": 0.06475121853788997
+      },
+      {
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_5",
+        "n": 4277,
+        "mean_signed": -0.001415760780084142
+      },
+      {
+        "sample": "full",
+        "regime": "short",
+        "horizon": "fwd_20",
+        "n": 4112,
+        "mean_signed": -0.014315044186328216
+      },
+      {
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_5",
+        "n": 5898,
+        "mean_signed": 0.004537510050206915
+      },
+      {
+        "sample": "full",
+        "regime": "flat",
+        "horizon": "fwd_20",
+        "n": 5898,
+        "mean_signed": 0.017967824205556742
+      }
+    ]
+  },
+  "param_combo_count": 1,
+  "R1": {
+    "split_utc": "2025-09-28T00:00:00+00:00",
+    "full": {
+      "trades": 8667,
+      "win_rate": 0.19106957424714435,
+      "avg_win": 13.25414883385706,
+      "avg_loss": -4.538844070903685,
+      "payoff": 2.920159544326042,
+      "profit_factor": 0.6897424340898481,
+      "net_pnl": -9872.965312238437,
+      "max_dd_amt": -9973.204710219372,
+      "max_dd_pct": -0.9880431193861309,
+      "start_equity": 10000.0,
+      "end_equity": 127.03468776156997,
+      "return_pct": -0.987296531223843
+    },
+    "in_sample": {
+      "trades": 6043,
+      "win_rate": 0.18732417673341056,
+      "avg_win": 18.209199974210627,
+      "avg_loss": -6.188109628240957,
+      "payoff": 2.942611082891692,
+      "profit_factor": 0.6782805428290359,
+      "net_pnl": -9776.992013484913,
+      "max_dd_amt": -9890.347723447694,
+      "max_dd_pct": -0.9798344965761592,
+      "start_equity": 10000.0,
+      "end_equity": 224.1447253417303,
+      "return_pct": -0.9775855274658269
+    },
+    "out_of_sample": {
+      "trades": 2624,
+      "win_rate": 0.19969512195121952,
+      "avg_win": 2.549725377978748,
+      "avg_loss": -0.6819187603878039,
+      "payoff": 3.739045654835382,
+      "profit_factor": 0.9329809157779715,
+      "net_pnl": -95.97329875352395,
+      "max_dd_amt": -332.4942400804344,
+      "max_dd_pct": -0.7336820244482333,
+      "start_equity": 222.76425689818828,
+      "end_equity": 127.03468776156997,
+      "return_pct": -0.42973487070850125
+    },
+    "by_symbol": [
+      {
+        "trades": 677,
+        "win_rate": 0.19497784342688332,
+        "avg_win": 13.862833733678269,
+        "avg_loss": -4.764485927260924,
+        "payoff": 2.9096179410163425,
+        "profit_factor": 0.7047148040626738,
+        "net_pnl": -766.750777511672,
+        "symbol": "ADAUSDT"
+      },
+      {
+        "trades": 787,
+        "win_rate": 0.17153748411689962,
+        "avg_win": 9.708261137615729,
+        "avg_loss": -3.3048610464768813,
+        "payoff": 2.9375701432183168,
+        "profit_factor": 0.6082392167706637,
+        "net_pnl": -844.1541487248035,
+        "symbol": "BNBUSDT"
+      },
+      {
+        "trades": 899,
+        "win_rate": 0.20244716351501668,
+        "avg_win": 12.603640135662754,
+        "avg_loss": -4.88895717964206,
+        "payoff": 2.5779812897820302,
+        "profit_factor": 0.6543829773226353,
+        "net_pnl": -1211.5197931127352,
+        "symbol": "DOGEUSDT"
+      },
+      {
+        "trades": 910,
+        "win_rate": 0.17142857142857143,
+        "avg_win": 11.600821311613819,
+        "avg_loss": -3.715442880240668,
+        "payoff": 3.1223253015969865,
+        "profit_factor": 0.6459983382614455,
+        "net_pnl": -991.7158070897076,
+        "symbol": "ETHUSDT"
+      },
+      {
+        "trades": 352,
+        "win_rate": 0.2215909090909091,
+        "avg_win": 2.2372189506112776,
+        "avg_loss": -0.8997263550839699,
+        "payoff": 2.4865548707889986,
+        "profit_factor": 0.7078513865749704,
+        "net_pnl": -72.02194314532811,
+        "symbol": "HYPEUSDT"
+      },
+      {
+        "trades": 783,
+        "win_rate": 0.20434227330779056,
+        "avg_win": 14.025444051356061,
+        "avg_loss": -5.187743243085393,
+        "payoff": 2.70357328691049,
+        "profit_factor": 0.6943366386929027,
+        "net_pnl": -987.8929922252305,
+        "symbol": "LINKUSDT"
+      },
+      {
+        "trades": 836,
+        "win_rate": 0.19617224880382775,
+        "avg_win": 20.10098154069152,
+        "avg_loss": -5.649220302336878,
+        "payoff": 3.558186876227233,
+        "profit_factor": 0.8683670352697413,
+        "net_pnl": -499.7150704969732,
+        "symbol": "SOLUSDT"
+      },
+      {
+        "trades": 907,
+        "win_rate": 0.1819184123484013,
+        "avg_win": 15.900764536288131,
+        "avg_loss": -4.314051906689803,
+        "payoff": 3.6858074219345403,
+        "profit_factor": 0.8196202488129369,
+        "net_pnl": -577.4003662762912,
+        "symbol": "SUIUSDT"
+      },
+      {
+        "trades": 967,
+        "win_rate": 0.19131334022750776,
+        "avg_win": 11.876589112173622,
+        "avg_loss": -5.177535720583117,
+        "payoff": 2.2938690823432943,
+        "profit_factor": 0.5426672381502677,
+        "net_pnl": -1851.663947743878,
+        "symbol": "UNIUSDT"
+      },
+      {
+        "trades": 679,
+        "win_rate": 0.1796759941089838,
+        "avg_win": 12.927958115004559,
+        "avg_loss": -5.115895188961124,
+        "payoff": 2.527017782322827,
+        "profit_factor": 0.5534940205446766,
+        "net_pnl": -1272.3427302207906,
+        "symbol": "XRPUSDT"
+      },
+      {
+        "trades": 870,
+        "win_rate": 0.20344827586206896,
+        "avg_win": 14.641974066853017,
+        "avg_loss": -4.890933831924979,
+        "payoff": 2.9936970259706444,
+        "profit_factor": 0.764623915724104,
+        "net_pnl": -797.7877356910266,
+        "symbol": "ZECUSDT"
+      }
+    ],
+    "by_year": [
+      {
+        "trades": 2109,
+        "win_rate": 0.1816026552868658,
+        "avg_win": 34.47543063100173,
+        "avg_loss": -11.806387082844712,
+        "payoff": 2.9200660955031963,
+        "profit_factor": 0.6479636816788668,
+        "net_pnl": -7173.73417331631,
+        "year": 2023
+      },
+      {
+        "trades": 2254,
+        "win_rate": 0.1929902395740905,
+        "avg_win": 14.352430919906237,
+        "avg_loss": -4.569345822921086,
+        "payoff": 3.1410253187470567,
+        "profit_factor": 0.7511522889801923,
+        "net_pnl": -2068.3326017342415,
+        "year": 2024
+      },
+      {
+        "trades": 2235,
+        "win_rate": 0.2,
+        "avg_win": 4.067426125402078,
+        "avg_loss": -1.2434678304671745,
+        "payoff": 3.2710344616425937,
+        "profit_factor": 0.8177586154106484,
+        "net_pnl": -405.1810028205794,
+        "year": 2025
+      },
+      {
+        "trades": 2069,
+        "win_rate": 0.1889801836636056,
+        "avg_win": 1.7476562889506089,
+        "avg_loss": -0.541746807715729,
+        "payoff": 3.22596508933682,
+        "profit_factor": 0.7516998509718096,
+        "net_pnl": -225.71753436730535,
+        "year": 2026
+      }
+    ],
+    "by_side": [
+      {
+        "trades": 4482,
+        "win_rate": 0.1934404283801874,
+        "avg_win": 15.240761889356573,
+        "avg_loss": -5.104016881631548,
+        "payoff": 2.986032813528767,
+        "profit_factor": 0.7161522681409241,
+        "net_pnl": -5237.280469025891,
+        "side": "long"
+      },
+      {
+        "trades": 4185,
+        "win_rate": 0.18853046594982079,
+        "avg_win": 11.071140571349988,
+        "avg_loss": -3.937224603653618,
+        "payoff": 2.8119149110965944,
+        "profit_factor": 0.653298252313078,
+        "net_pnl": -4635.684843212546,
+        "side": "short"
+      }
+    ],
+    "insufficient_full": 0,
+    "insufficient_is": 0,
+    "insufficient_oos": 0
+  },
+  "baseline_random_direction": {
+    "split_utc": "2025-09-28T00:00:00+00:00",
+    "full": {
+      "trades": 17963,
+      "win_rate": 0.346211657295552,
+      "avg_win": 1.9289574266102543,
+      "avg_loss": -1.8729403535433529,
+      "payoff": 1.0299086262736155,
+      "profit_factor": 0.5453850261236048,
+      "net_pnl": -9999.625275923963,
+      "max_dd_amt": -10052.759341671892,
+      "max_dd_pct": -0.9999627256461961,
+      "start_equity": 10000.0,
+      "end_equity": 0.37472407600389857,
+      "return_pct": -0.9999625275923996
+    },
+    "in_sample": {
+      "trades": 12500,
+      "win_rate": 0.34696,
+      "avg_win": 2.7624199847577047,
+      "avg_loss": -2.692011420224925,
+      "payoff": 1.0261546306987424,
+      "profit_factor": 0.545195716444989,
+      "net_pnl": -9994.273749401902,
+      "max_dd_amt": -10047.422734507461,
+      "max_dd_pct": -0.9994318854992799,
+      "start_equity": 10000.0,
+      "end_equity": 5.729625135076479,
+      "return_pct": -0.9994270374864923
+    },
+    "out_of_sample": {
+      "trades": 5463,
+      "win_rate": 0.34449935932637743,
+      "avg_win": 0.008273518700852998,
+      "avg_loss": -0.005842582719091606,
+      "payoff": 1.4160721548396578,
+      "profit_factor": 0.7442188761262875,
+      "net_pnl": -5.351526522061704,
+      "max_dd_amt": -7.046757700129123,
+      "max_dd_pct": -0.949508186194166,
+      "start_equity": 5.7217224467667975,
+      "end_equity": 0.37472407600389857,
+      "return_pct": -0.9345085191583095
+    },
+    "by_symbol": [
+      {
+        "trades": 2023,
+        "win_rate": 0.3707365299060801,
+        "avg_win": 1.8798002501461009,
+        "avg_loss": -1.9644342556259173,
+        "payoff": 0.9569168552027464,
+        "profit_factor": 0.5637766232537783,
+        "net_pnl": -1090.8746198022177,
+        "symbol": "ADAUSDT"
+      },
+      {
+        "trades": 1976,
+        "win_rate": 0.2813765182186235,
+        "avg_win": 1.2186757256734448,
+        "avg_loss": -1.2208082460124925,
+        "payoff": 0.9982531897650486,
+        "profit_factor": 0.3908653334573007,
+        "net_pnl": -1055.9640058633042,
+        "symbol": "BNBUSDT"
+      },
+      {
+        "trades": 2227,
+        "win_rate": 0.3453075886843287,
+        "avg_win": 2.503064137864596,
+        "avg_loss": -2.0759206215226875,
+        "payoff": 1.2057610064245128,
+        "profit_factor": 0.6359603662143007,
+        "net_pnl": -1101.8359441622038,
+        "symbol": "DOGEUSDT"
+      },
+      {
+        "trades": 1943,
+        "win_rate": 0.2902727740607308,
+        "avg_win": 1.3887717661734758,
+        "avg_loss": -1.650011345843807,
+        "payoff": 0.8416740707096564,
+        "profit_factor": 0.3442379810589168,
+        "net_pnl": -1492.0983697967697,
+        "symbol": "ETHUSDT"
+      },
+      {
+        "trades": 740,
+        "win_rate": 0.40405405405405403,
+        "avg_win": 0.008516469718789877,
+        "avg_loss": -0.008078648827186207,
+        "payoff": 1.0541948166047665,
+        "profit_factor": 0.7147488665869053,
+        "net_pnl": -1.0162596868709444,
+        "symbol": "HYPEUSDT"
+      },
+      {
+        "trades": 1598,
+        "win_rate": 0.37797246558197745,
+        "avg_win": 2.768375584043977,
+        "avg_loss": -2.210409118469948,
+        "payoff": 1.2524267842146142,
+        "profit_factor": 0.761031969482522,
+        "net_pnl": -525.0478109965659,
+        "symbol": "LINKUSDT"
+      },
+      {
+        "trades": 1567,
+        "win_rate": 0.3433312061263561,
+        "avg_win": 2.446592031365138,
+        "avg_loss": -2.4714801016417525,
+        "payoff": 0.9899298925125547,
+        "profit_factor": 0.5175726746081191,
+        "net_pnl": -1226.886511714919,
+        "symbol": "SOLUSDT"
+      },
+      {
+        "trades": 1628,
+        "win_rate": 0.3796068796068796,
+        "avg_win": 1.2042267173180248,
+        "avg_loss": -1.3649494035801346,
+        "payoff": 0.8822500776654802,
+        "profit_factor": 0.5398322257398681,
+        "net_pnl": -634.3867863133968,
+        "symbol": "SUIUSDT"
+      },
+      {
+        "trades": 1633,
+        "win_rate": 0.36007348438456827,
+        "avg_win": 2.1175274906694073,
+        "avg_loss": -2.4686384252227596,
+        "payoff": 0.8577714212960654,
+        "profit_factor": 0.48265033083453257,
+        "net_pnl": -1334.6209898441723,
+        "symbol": "UNIUSDT"
+      },
+      {
+        "trades": 1143,
+        "win_rate": 0.310586176727909,
+        "avg_win": 2.5712360453323173,
+        "avg_loss": -2.5953762194617185,
+        "payoff": 0.9906987765594893,
+        "profit_factor": 0.4463173422317496,
+        "net_pnl": -1132.3676648428614,
+        "symbol": "XRPUSDT"
+      },
+      {
+        "trades": 1485,
+        "win_rate": 0.38922558922558925,
+        "avg_win": 2.2623008388813117,
+        "avg_loss": -1.8876915080199357,
+        "payoff": 1.1984483848498724,
+        "profit_factor": 0.7637300622306794,
+        "net_pnl": -404.5263129006837,
+        "symbol": "ZECUSDT"
+      }
+    ],
+    "by_year": [
+      {
+        "trades": 4337,
+        "win_rate": 0.316808854046576,
+        "avg_win": 7.782508383964265,
+        "avg_loss": -6.711561402097954,
+        "payoff": 1.1595674862680307,
+        "profit_factor": 0.5377137111482532,
+        "net_pnl": -9193.18991484934,
+        "year": 2023
+      },
+      {
+        "trades": 4776,
+        "win_rate": 0.3620184254606365,
+        "avg_win": 0.7092671221963063,
+        "avg_loss": -0.6519860547911831,
+        "payoff": 1.087856276962042,
+        "profit_factor": 0.6172968503010733,
+        "net_pnl": -760.2786546713216,
+        "year": 2024
+      },
+      {
+        "trades": 4572,
+        "win_rate": 0.36811023622047245,
+        "avg_win": 0.041882610886528546,
+        "avg_loss": -0.039205597021270897,
+        "payoff": 1.0682814207319746,
+        "profit_factor": 0.6223321672176924,
+        "net_pnl": -42.776535672424075,
+        "year": 2025
+      },
+      {
+        "trades": 4278,
+        "win_rate": 0.33496961196820946,
+        "avg_win": 0.004332469031983141,
+        "avg_loss": -0.003370333516242769,
+        "payoff": 1.2854719009568394,
+        "profit_factor": 0.6474802228721093,
+        "net_pnl": -3.3801707308788376,
+        "year": 2026
+      }
+    ],
+    "by_side": [
+      {
+        "trades": 8829,
+        "win_rate": 0.3437535394721939,
+        "avg_win": 1.8610675545633888,
+        "avg_loss": -1.9472768030729275,
+        "payoff": 0.9557283030468524,
+        "profit_factor": 0.5006274421379353,
+        "net_pnl": -5634.1817689046575,
+        "side": "long"
+      },
+      {
+        "trades": 9134,
+        "win_rate": 0.3485876943288811,
+        "avg_win": 1.9936702914539224,
+        "avg_loss": -1.8005528932787556,
+        "payoff": 1.1072544988242503,
+        "profit_factor": 0.5925207267657837,
+        "net_pnl": -4365.443507019308,
+        "side": "short"
+      }
+    ],
+    "insufficient_full": 0,
+    "insufficient_is": 0,
+    "insufficient_oos": 0
+  },
+  "baseline_random_entry": {
+    "split_utc": "2025-09-28T00:00:00+00:00",
+    "full": {
+      "trades": 25339,
+      "win_rate": 0.33943723114566476,
+      "avg_win": 1.1216171193215245,
+      "avg_loss": -1.1737976778820132,
+      "payoff": 0.9555455258229488,
+      "profit_factor": 0.49101727013999175,
+      "net_pnl": -9999.996689104702,
+      "max_dd_amt": -9999.996689104724,
+      "max_dd_pct": -0.9999996689104724,
+      "start_equity": 10000.0,
+      "end_equity": 0.003310895275865265,
+      "return_pct": -0.9999996689104724
+    },
+    "in_sample": {
+      "trades": 17345,
+      "win_rate": 0.3428077255693283,
+      "avg_win": 1.62237203635688,
+      "avg_loss": -1.723513559761751,
+      "payoff": 0.9413166651158508,
+      "profit_factor": 0.49101402673733213,
+      "net_pnl": -9999.706939546193,
+      "max_dd_amt": -9999.707204968568,
+      "max_dd_pct": -0.9999707204968569,
+      "start_equity": 10000.0,
+      "end_equity": 0.2931485215966697,
+      "return_pct": -0.9999706851478404
+    },
+    "out_of_sample": {
+      "trades": 7994,
+      "win_rate": 0.33212409306980234,
+      "avg_win": 0.00015243506833246065,
+      "avg_loss": -0.00013007392113365305,
+      "payoff": 1.171911071826851,
+      "profit_factor": 0.5827727843604213,
+      "net_pnl": -0.2897495585098906,
+      "max_dd_amt": -0.2925810497903963,
+      "max_dd_pct": -0.9888104582396664,
+      "start_equity": 0.29050776064819295,
+      "end_equity": 0.003310895275865265,
+      "return_pct": -0.9886030746012504
+    },
+    "by_symbol": [
+      {
+        "trades": 2421,
+        "win_rate": 0.3560512185047501,
+        "avg_win": 1.1738999429057735,
+        "avg_loss": -1.487117472572652,
+        "payoff": 0.7893794300425877,
+        "profit_factor": 0.43646252001071884,
+        "net_pnl": -1306.514388955988,
+        "symbol": "ADAUSDT"
+      },
+      {
+        "trades": 2433,
+        "win_rate": 0.28606658446362515,
+        "avg_win": 0.9823860996604278,
+        "avg_loss": -1.019088735710516,
+        "payoff": 0.9639848476742323,
+        "profit_factor": 0.3862599044221448,
+        "net_pnl": -1086.4164085655086,
+        "symbol": "BNBUSDT"
+      },
+      {
+        "trades": 2778,
+        "win_rate": 0.33801295896328293,
+        "avg_win": 1.398737413478143,
+        "avg_loss": -1.1801799032566305,
+        "payoff": 1.1851899948630011,
+        "profit_factor": 0.6051622649137347,
+        "net_pnl": -856.9364108329668,
+        "symbol": "DOGEUSDT"
+      },
+      {
+        "trades": 2589,
+        "win_rate": 0.28157589803012745,
+        "avg_win": 1.159200403147665,
+        "avg_loss": -0.9506635586717801,
+        "payoff": 1.2193592492040426,
+        "profit_factor": 0.47791015734932635,
+        "net_pnl": -923.1771252348632,
+        "symbol": "ETHUSDT"
+      },
+      {
+        "trades": 966,
+        "win_rate": 0.39648033126293997,
+        "avg_win": 0.0003959858213623242,
+        "avg_loss": -0.00041959887393964963,
+        "payoff": 0.9437246998410161,
+        "profit_factor": 0.6199769468938406,
+        "net_pnl": -0.09296357392504556,
+        "symbol": "HYPEUSDT"
+      },
+      {
+        "trades": 2448,
+        "win_rate": 0.3374183006535948,
+        "avg_win": 1.0732359473865092,
+        "avg_loss": -1.142565977591822,
+        "payoff": 0.9393207643453211,
+        "profit_factor": 0.47834707234848034,
+        "net_pnl": -966.7491231126786,
+        "symbol": "LINKUSDT"
+      },
+      {
+        "trades": 2435,
+        "win_rate": 0.3425051334702259,
+        "avg_win": 1.9819469431999357,
+        "avg_loss": -1.577831360945833,
+        "payoff": 1.2561208962229367,
+        "profit_factor": 0.6543440521236285,
+        "net_pnl": -873.1642582455316,
+        "symbol": "SOLUSDT"
+      },
+      {
+        "trades": 2400,
+        "win_rate": 0.36083333333333334,
+        "avg_win": 0.4738982418398438,
+        "avg_loss": -0.6257698090104593,
+        "payoff": 0.7573044193187066,
+        "profit_factor": 0.42752648443937413,
+        "net_pnl": -549.5350095887399,
+        "symbol": "SUIUSDT"
+      },
+      {
+        "trades": 2584,
+        "win_rate": 0.3703560371517028,
+        "avg_win": 0.9331595905565837,
+        "avg_loss": -1.3726187090835578,
+        "payoff": 0.6798388979992971,
+        "profit_factor": 0.39988065481581275,
+        "net_pnl": -1340.2169115162983,
+        "symbol": "UNIUSDT"
+      },
+      {
+        "trades": 2040,
+        "win_rate": 0.3196078431372549,
+        "avg_win": 1.18033535268293,
+        "avg_loss": -1.2354813744191762,
+        "payoff": 0.9553647486088803,
+        "profit_factor": 0.4487736427182925,
+        "net_pnl": -945.2694977445461,
+        "symbol": "XRPUSDT"
+      },
+      {
+        "trades": 2245,
+        "win_rate": 0.38173719376391985,
+        "avg_win": 1.3772675387404474,
+        "avg_loss": -1.6802902539151434,
+        "payoff": 0.8196604934959059,
+        "profit_factor": 0.506087206719014,
+        "net_pnl": -1151.9245917336555,
+        "symbol": "ZECUSDT"
+      }
+    ],
+    "by_year": [
+      {
+        "trades": 6144,
+        "win_rate": 0.3133138020833333,
+        "avg_win": 4.847439495533273,
+        "avg_loss": -4.534764485547623,
+        "payoff": 1.0689506612707564,
+        "profit_factor": 0.48772932518279355,
+        "net_pnl": -9800.85033562387,
+        "year": 2023
+      },
+      {
+        "trades": 6367,
+        "win_rate": 0.3493010837128946,
+        "avg_win": 0.13861540977019293,
+        "avg_loss": -0.12143162561584671,
+        "payoff": 1.1415099572882912,
+        "profit_factor": 0.6127729049020418,
+        "net_pnl": -194.81055359754384,
+        "year": 2024
+      },
+      {
+        "trades": 6620,
+        "win_rate": 0.36737160120845924,
+        "avg_win": 0.003000856631563493,
+        "avg_loss": -0.0027576578365543845,
+        "payoff": 1.088190344641516,
+        "profit_factor": 0.6319195124565823,
+        "net_pnl": -4.250987691527349,
+        "year": 2025
+      },
+      {
+        "trades": 6208,
+        "win_rate": 0.32538659793814434,
+        "avg_win": 6.389095347181361e-05,
+        "avg_loss": -5.106779316434281e-05,
+        "payoff": 1.25110073321955,
+        "profit_factor": 0.6034440021737085,
+        "net_pnl": -0.08481219175920418,
+        "year": 2026
+      }
+    ],
+    "by_side": [
+      {
+        "trades": 12633,
+        "win_rate": 0.33689543259716614,
+        "avg_win": 1.1450037261329744,
+        "avg_loss": -1.1811887185503653,
+        "payoff": 0.9693656129210245,
+        "profit_factor": 0.4924937386405492,
+        "net_pnl": -5021.682036874472,
+        "side": "long"
+      },
+      {
+        "trades": 12706,
+        "win_rate": 0.3419644262553124,
+        "avg_win": 1.0987095477243947,
+        "avg_loss": -1.1663924933731282,
+        "payoff": 0.9419724097734896,
+        "profit_factor": 0.4895192106764517,
+        "net_pnl": -4978.314652230231,
+        "side": "short"
+      }
+    ],
+    "insufficient_full": 0,
+    "insufficient_is": 0,
+    "insufficient_oos": 0
+  },
+  "verdict": "R1 不达标：样本外净盈亏不为正；样本外未同时优于两条随机基线；样本内净盈亏不为正；全样本净盈亏不为正。不改规则凑结论。"
+}

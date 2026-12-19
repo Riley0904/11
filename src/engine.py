@@ -139,12 +139,13 @@ def _open_position(
     book.cash -= margin + fee
     stop_atr = cfg["strategy"]["stop_atr"]
     take_atr = cfg["strategy"]["take_atr"]
+    use_take = bool(cfg["strategy"].get("use_take", True))
     if side == 1:
         stop = px - stop_atr * atr
-        take = px + take_atr * atr
+        take = px + take_atr * atr if use_take else float("inf")
     else:
         stop = px + stop_atr * atr
-        take = px - take_atr * atr
+        take = px - take_atr * atr if use_take else float("-inf")
     book.positions[symbol] = Position(
         symbol=symbol,
         side=side,
@@ -179,6 +180,21 @@ def generate_signals(hourly: dict, cfg: dict, hypothesis: str) -> dict[str, dict
             if hypothesis == "H2":
                 long_m = long_m & (d["btc_direction"] == 1)
                 short_m = short_m & (d["btc_direction"] == -1)
+        elif hypothesis == "R1":
+            long_m = (
+                atr_ok
+                & (d["direction"] == 1)
+                & (d["prev_low"] <= d["prev_ema20"])
+                & (d["close"] > d["ema20"])
+                & (d["close"] > d["open"])
+            )
+            short_m = (
+                atr_ok
+                & (d["direction"] == -1)
+                & (d["prev_high"] >= d["prev_ema20"])
+                & (d["close"] < d["ema20"])
+                & (d["close"] < d["open"])
+            )
         elif hypothesis == "H3":
             vol_ok = d["vol_ratio"] > st["pullback_volume_mult"]
             long_m = (
@@ -200,10 +216,14 @@ def generate_signals(hourly: dict, cfg: dict, hypothesis: str) -> dict[str, dict
         else:
             raise ValueError(hypothesis)
         side = np.where(long_m, 1, np.where(short_m, -1, 0))
-        hit = d.loc[side != 0, ["open_time", "atr", "vol_ratio"]].copy()
+        cols = ["open_time", "atr"]
+        if "vol_ratio" in d.columns:
+            cols.append("vol_ratio")
+        hit = d.loc[side != 0, cols].copy()
         hit["side"] = side[side != 0]
         for row in hit.itertuples(index=False):
-            mapping[int(row.open_time)] = (int(row.side), float(row.atr), float(row.vol_ratio) if pd.notna(row.vol_ratio) else 1.0)
+            vol_ratio = float(row.vol_ratio) if hasattr(row, "vol_ratio") and pd.notna(row.vol_ratio) else 1.0
+            mapping[int(row.open_time)] = (int(row.side), float(row.atr), vol_ratio)
         out[symbol] = mapping
     return out
 
@@ -246,7 +266,8 @@ def run_backtest(
     pending_exits: dict[str, str] = {}
     lev = cfg["portfolio"]["leverage"]
     mmr = cfg["portfolio"]["mmr"]
-    max_hold = cfg["strategy"]["max_hold_bars"]
+    max_hold = int(cfg["strategy"].get("max_hold_bars") or 0)
+    exit_on_ema_cross = bool(cfg["strategy"].get("exit_on_ema_cross", False))
     prev_close_marks: dict[str, float] = {}
 
     for i, t in enumerate(times):
@@ -354,11 +375,19 @@ def run_backtest(
             sig = signals.get(symbol, {}).get(int(bar.open_time))
             signal_time = int(bar.close_time)
             direction = int(getattr(bar, "direction", 0) or 0)
+            ema20 = getattr(bar, "ema20", None)
             if pos is not None:
-                if pos.hold_bars >= max_hold:
+                if max_hold > 0 and pos.hold_bars >= max_hold:
                     pending_exits[symbol] = "max_hold"
                 elif direction != pos.side:
                     pending_exits[symbol] = "direction_off"
+                elif (
+                    exit_on_ema_cross
+                    and ema20 is not None
+                    and pd.notna(ema20)
+                    and ((pos.side == 1 and float(bar.close) < float(ema20)) or (pos.side == -1 and float(bar.close) > float(ema20)))
+                ):
+                    pending_exits[symbol] = "structure_fail"
                 elif sig is not None and sig[0] == -pos.side:
                     pending_exits[symbol] = "reverse"
                     candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=True))

@@ -8,3 +8,11 @@ python3 run.py
 ```
 
 主结果在 `outputs/summary.md`、`outputs/trades.csv`、`outputs/equity.csv`、`outputs/data_quality.md`。
+
+R1（日线选边 + 1 小时回撤顺势）规则见 `PRE_REGISTER_R1.md`：
+
+```bash
+PYTHONPATH=. python3 run_r1.py
+```
+
+结果在 `outputs_r1/`。

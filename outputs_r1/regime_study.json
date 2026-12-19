@@ -1,0 +1,2292 @@
+{
+  "by_symbol": [
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 283,
+      "mean_raw": 0.019158447029580992,
+      "mean_signed": 0.019158447029580992,
+      "hit_rate": 0.4381625441696113
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 283,
+      "mean_raw": 0.034875942491296615,
+      "mean_signed": 0.034875942491296615,
+      "hit_rate": 0.2826855123674912
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 201,
+      "mean_raw": 0.035272632158075426,
+      "mean_signed": -0.035272632158075426,
+      "hit_rate": 0.39303482587064675
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 201,
+      "mean_raw": 0.16291411444464562,
+      "mean_signed": -0.16291411444464562,
+      "hit_rate": 0.39800995024875624
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 517,
+      "mean_raw": 0.005898865579288904,
+      "mean_signed": 0.005898865579288904,
+      "hit_rate": 0.5029013539651838
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 517,
+      "mean_raw": 0.05500242701288041,
+      "mean_signed": 0.05500242701288041,
+      "hit_rate": 0.47775628626692457
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 31,
+      "mean_raw": -0.032249114574403805,
+      "mean_signed": -0.032249114574403805,
+      "hit_rate": 0.22580645161290322
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 31,
+      "mean_raw": -0.030280130685395566,
+      "mean_signed": -0.030280130685395566,
+      "hit_rate": 0.41935483870967744
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 200,
+      "mean_raw": -0.0034014756585378884,
+      "mean_signed": 0.0034014756585378884,
+      "hit_rate": 0.595
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 185,
+      "mean_raw": -0.02621480644031059,
+      "mean_signed": 0.02621480644031059,
+      "hit_rate": 0.6810810810810811
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 193,
+      "mean_raw": -0.014165054746909801,
+      "mean_signed": -0.014165054746909801,
+      "hit_rate": 0.33678756476683935
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 193,
+      "mean_raw": -0.05576329184744736,
+      "mean_signed": -0.05576329184744736,
+      "hit_rate": 0.25906735751295334
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 314,
+      "mean_raw": 0.014083178208805424,
+      "mean_signed": 0.014083178208805424,
+      "hit_rate": 0.4171974522292994
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 314,
+      "mean_raw": 0.02844333654073145,
+      "mean_signed": 0.02844333654073145,
+      "hit_rate": 0.2961783439490446
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 401,
+      "mean_raw": 0.015983800329340603,
+      "mean_signed": -0.015983800329340603,
+      "hit_rate": 0.4937655860349127
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 386,
+      "mean_raw": 0.07226942438320287,
+      "mean_signed": -0.07226942438320287,
+      "hit_rate": 0.533678756476684
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 710,
+      "mean_raw": 0.0004448703356884096,
+      "mean_signed": 0.0004448703356884096,
+      "hit_rate": 0.45774647887323944
+    },
+    {
+      "symbol": "XRPUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 710,
+      "mean_raw": 0.0248928724494392,
+      "mean_signed": 0.0248928724494392,
+      "hit_rate": 0.4183098591549296
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 313,
+      "mean_raw": 0.023811405480658493,
+      "mean_signed": 0.023811405480658493,
+      "hit_rate": 0.4504792332268371
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 313,
+      "mean_raw": 0.0871783564083046,
+      "mean_signed": 0.0871783564083046,
+      "hit_rate": 0.4217252396166134
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 314,
+      "mean_raw": 0.0065148777138341555,
+      "mean_signed": -0.0065148777138341555,
+      "hit_rate": 0.4681528662420382
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 314,
+      "mean_raw": 0.026941447874277647,
+      "mean_signed": -0.026941447874277647,
+      "hit_rate": 0.5095541401273885
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 374,
+      "mean_raw": 0.007239322313969853,
+      "mean_signed": 0.007239322313969853,
+      "hit_rate": 0.5053475935828877
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 374,
+      "mean_raw": 0.03997402344356646,
+      "mean_signed": 0.03997402344356646,
+      "hit_rate": 0.5213903743315508
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 60,
+      "mean_raw": -0.019958475900633262,
+      "mean_signed": -0.019958475900633262,
+      "hit_rate": 0.31666666666666665
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 60,
+      "mean_raw": -0.07992010979158938,
+      "mean_signed": -0.07992010979158938,
+      "hit_rate": 0.21666666666666667
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 226,
+      "mean_raw": -0.01192008658171145,
+      "mean_signed": 0.01192008658171145,
+      "hit_rate": 0.6238938053097345
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 211,
+      "mean_raw": -0.05126500183908758,
+      "mean_signed": 0.05126500183908758,
+      "hit_rate": 0.7393364928909952
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 138,
+      "mean_raw": -0.015176317925040726,
+      "mean_signed": -0.015176317925040726,
+      "hit_rate": 0.4492753623188406
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 138,
+      "mean_raw": -0.050142498895008755,
+      "mean_signed": -0.050142498895008755,
+      "hit_rate": 0.35507246376811596
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 373,
+      "mean_raw": 0.016770673891174565,
+      "mean_signed": 0.016770673891174565,
+      "hit_rate": 0.4289544235924933
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 373,
+      "mean_raw": 0.060299246563817625,
+      "mean_signed": 0.060299246563817625,
+      "hit_rate": 0.38873994638069703
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 540,
+      "mean_raw": -0.0012004962320793758,
+      "mean_signed": 0.0012004962320793758,
+      "hit_rate": 0.5333333333333333
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 525,
+      "mean_raw": -0.0044900966771891405,
+      "mean_signed": 0.0044900966771891405,
+      "hit_rate": 0.6019047619047619
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 512,
+      "mean_raw": 0.0011976067807990321,
+      "mean_signed": 0.0011976067807990321,
+      "hit_rate": 0.490234375
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 512,
+      "mean_raw": 0.015684804531997363,
+      "mean_signed": 0.015684804531997363,
+      "hit_rate": 0.4765625
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 424,
+      "mean_raw": 0.023213172219151007,
+      "mean_signed": 0.023213172219151007,
+      "hit_rate": 0.5023584905660378
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 424,
+      "mean_raw": 0.09195447745465309,
+      "mean_signed": 0.09195447745465309,
+      "hit_rate": 0.5070754716981132
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 226,
+      "mean_raw": 0.022014766393933766,
+      "mean_signed": -0.022014766393933766,
+      "hit_rate": 0.37168141592920356
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 226,
+      "mean_raw": 0.08118525511145055,
+      "mean_signed": -0.08118525511145055,
+      "hit_rate": 0.38495575221238937
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 351,
+      "mean_raw": 0.014560797062166212,
+      "mean_signed": 0.014560797062166212,
+      "hit_rate": 0.5213675213675214
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 351,
+      "mean_raw": 0.05312925133597367,
+      "mean_signed": 0.05312925133597367,
+      "hit_rate": 0.5527065527065527
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 74,
+      "mean_raw": -0.006961387061247785,
+      "mean_signed": -0.006961387061247785,
+      "hit_rate": 0.4189189189189189
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 74,
+      "mean_raw": -0.027228566556331137,
+      "mean_signed": -0.027228566556331137,
+      "hit_rate": 0.33783783783783783
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 167,
+      "mean_raw": -0.014366685009802746,
+      "mean_signed": 0.014366685009802746,
+      "hit_rate": 0.562874251497006
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 152,
+      "mean_raw": -0.025711234161222635,
+      "mean_signed": 0.025711234161222635,
+      "hit_rate": 0.5394736842105263
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 183,
+      "mean_raw": -0.00794892778243771,
+      "mean_signed": -0.00794892778243771,
+      "hit_rate": 0.39344262295081966
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 183,
+      "mean_raw": -0.05082165010442197,
+      "mean_signed": -0.05082165010442197,
+      "hit_rate": 0.3551912568306011
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 498,
+      "mean_raw": 0.018729402366240343,
+      "mean_signed": 0.018729402366240343,
+      "hit_rate": 0.4899598393574297
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 498,
+      "mean_raw": 0.07424454722008916,
+      "mean_signed": 0.07424454722008916,
+      "hit_rate": 0.4819277108433735
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 393,
+      "mean_raw": 0.006554963889038095,
+      "mean_signed": -0.006554963889038095,
+      "hit_rate": 0.4529262086513995
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 378,
+      "mean_raw": 0.038200423446248646,
+      "mean_signed": -0.038200423446248646,
+      "hit_rate": 0.4470899470899471
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 534,
+      "mean_raw": 0.006846790233397453,
+      "mean_signed": 0.006846790233397453,
+      "hit_rate": 0.47752808988764045
+    },
+    {
+      "symbol": "SOLUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 534,
+      "mean_raw": 0.01750562780864708,
+      "mean_signed": 0.01750562780864708,
+      "hit_rate": 0.4850187265917603
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 379,
+      "mean_raw": 0.013661525402280108,
+      "mean_signed": 0.013661525402280108,
+      "hit_rate": 0.5408970976253298
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 379,
+      "mean_raw": 0.05365429338771066,
+      "mean_signed": 0.05365429338771066,
+      "hit_rate": 0.6094986807387863
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 151,
+      "mean_raw": 0.008107642108029015,
+      "mean_signed": -0.008107642108029015,
+      "hit_rate": 0.4304635761589404
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 151,
+      "mean_raw": -0.0013059307761004307,
+      "mean_signed": 0.0013059307761004307,
+      "hit_rate": 0.5099337748344371
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 471,
+      "mean_raw": 0.0050147985829382576,
+      "mean_signed": 0.0050147985829382576,
+      "hit_rate": 0.524416135881104
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 471,
+      "mean_raw": 0.03214288355866906,
+      "mean_signed": 0.03214288355866906,
+      "hit_rate": 0.6114649681528662
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 130,
+      "mean_raw": 0.0011264786895416254,
+      "mean_signed": 0.0011264786895416254,
+      "hit_rate": 0.43846153846153846
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 130,
+      "mean_raw": -0.03492881823678375,
+      "mean_signed": -0.03492881823678375,
+      "hit_rate": 0.36923076923076925
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 136,
+      "mean_raw": -0.012106880509642126,
+      "mean_signed": 0.012106880509642126,
+      "hit_rate": 0.5882352941176471
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 121,
+      "mean_raw": -0.018633048661145027,
+      "mean_signed": 0.018633048661145027,
+      "hit_rate": 0.49586776859504134
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 158,
+      "mean_raw": -0.00572404343152487,
+      "mean_signed": -0.00572404343152487,
+      "hit_rate": 0.5063291139240507
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 158,
+      "mean_raw": -0.026713020691910564,
+      "mean_signed": -0.026713020691910564,
+      "hit_rate": 0.4430379746835443
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 509,
+      "mean_raw": 0.010460039994311535,
+      "mean_signed": 0.010460039994311535,
+      "hit_rate": 0.5147347740667977
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 509,
+      "mean_raw": 0.031029923031749413,
+      "mean_signed": 0.031029923031749413,
+      "hit_rate": 0.5481335952848723
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 287,
+      "mean_raw": -0.0014713651254318746,
+      "mean_signed": 0.0014713651254318746,
+      "hit_rate": 0.5052264808362369
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 272,
+      "mean_raw": -0.009013950129373947,
+      "mean_signed": 0.009013950129373947,
+      "hit_rate": 0.5036764705882353
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 629,
+      "mean_raw": 0.0023172834187328933,
+      "mean_signed": 0.0023172834187328933,
+      "hit_rate": 0.519872813990461
+    },
+    {
+      "symbol": "BNBUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 629,
+      "mean_raw": 0.017358729549779423,
+      "mean_signed": 0.017358729549779423,
+      "hit_rate": 0.5691573926868044
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 294,
+      "mean_raw": 0.022001055637561818,
+      "mean_signed": 0.022001055637561818,
+      "hit_rate": 0.5374149659863946
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 294,
+      "mean_raw": 0.16504693869947984,
+      "mean_signed": 0.16504693869947984,
+      "hit_rate": 0.4965986394557823
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 277,
+      "mean_raw": 0.013887108820199938,
+      "mean_signed": -0.013887108820199938,
+      "hit_rate": 0.4151624548736462
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 277,
+      "mean_raw": 0.08094704350984096,
+      "mean_signed": -0.08094704350984096,
+      "hit_rate": 0.3285198555956679
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 430,
+      "mean_raw": -0.0014286122115034538,
+      "mean_signed": -0.0014286122115034538,
+      "hit_rate": 0.5
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 430,
+      "mean_raw": -0.0027514232469936146,
+      "mean_signed": -0.0027514232469936146,
+      "hit_rate": 0.4325581395348837
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 187,
+      "mean_raw": 0.06982627461323536,
+      "mean_signed": 0.06982627461323536,
+      "hit_rate": 0.5133689839572193
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 187,
+      "mean_raw": 0.2599635817543526,
+      "mean_signed": 0.2599635817543526,
+      "hit_rate": 0.5294117647058824
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 69,
+      "mean_raw": -0.04698401999571647,
+      "mean_signed": 0.04698401999571647,
+      "hit_rate": 0.7246376811594203
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 54,
+      "mean_raw": -0.00831387477366112,
+      "mean_signed": 0.00831387477366112,
+      "hit_rate": 0.6666666666666666
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 168,
+      "mean_raw": 0.051870080392101905,
+      "mean_signed": 0.051870080392101905,
+      "hit_rate": 0.6130952380952381
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 168,
+      "mean_raw": 0.10814097013266763,
+      "mean_signed": 0.10814097013266763,
+      "hit_rate": 0.6011904761904762
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 481,
+      "mean_raw": 0.04059422808756379,
+      "mean_signed": 0.04059422808756379,
+      "hit_rate": 0.5280665280665281
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 481,
+      "mean_raw": 0.20194800367091686,
+      "mean_signed": 0.20194800367091686,
+      "hit_rate": 0.5093555093555093
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 346,
+      "mean_raw": 0.0017480686806096706,
+      "mean_signed": -0.0017480686806096706,
+      "hit_rate": 0.476878612716763
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 331,
+      "mean_raw": 0.06638483931857476,
+      "mean_signed": -0.06638483931857476,
+      "hit_rate": 0.38368580060422963
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 598,
+      "mean_raw": 0.013544933536666614,
+      "mean_signed": 0.013544933536666614,
+      "hit_rate": 0.5317725752508361
+    },
+    {
+      "symbol": "ZECUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 598,
+      "mean_raw": 0.0284022926188644,
+      "mean_signed": 0.0284022926188644,
+      "hit_rate": 0.479933110367893
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 327,
+      "mean_raw": 0.027373930305781276,
+      "mean_signed": 0.027373930305781276,
+      "hit_rate": 0.5137614678899083
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 327,
+      "mean_raw": 0.11412319708004616,
+      "mean_signed": 0.11412319708004616,
+      "hit_rate": 0.6422018348623854
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 271,
+      "mean_raw": 0.014259063828556998,
+      "mean_signed": -0.014259063828556998,
+      "hit_rate": 0.5202952029520295
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 271,
+      "mean_raw": 0.028580138369747814,
+      "mean_signed": -0.028580138369747814,
+      "hit_rate": 0.6088560885608856
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 280,
+      "mean_raw": -0.003453462855719046,
+      "mean_signed": -0.003453462855719046,
+      "hit_rate": 0.40714285714285714
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 280,
+      "mean_raw": 0.015577933587558596,
+      "mean_signed": 0.015577933587558596,
+      "hit_rate": 0.375
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 62,
+      "mean_raw": -0.04235561327121375,
+      "mean_signed": -0.04235561327121375,
+      "hit_rate": 0.3225806451612903
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 62,
+      "mean_raw": -0.11494249112162921,
+      "mean_signed": -0.11494249112162921,
+      "hit_rate": 0.20967741935483872
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 190,
+      "mean_raw": -0.012883664563319767,
+      "mean_signed": 0.012883664563319767,
+      "hit_rate": 0.5894736842105263
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 175,
+      "mean_raw": -0.04126633936680227,
+      "mean_signed": 0.04126633936680227,
+      "hit_rate": 0.6114285714285714
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 172,
+      "mean_raw": -0.005058578198605599,
+      "mean_signed": -0.005058578198605599,
+      "hit_rate": 0.4011627906976744
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 172,
+      "mean_raw": -0.0327418523309986,
+      "mean_signed": -0.0327418523309986,
+      "hit_rate": 0.37790697674418605
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 389,
+      "mean_raw": 0.016260224131555853,
+      "mean_signed": 0.016260224131555853,
+      "hit_rate": 0.4832904884318766
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 389,
+      "mean_raw": 0.07761401284224702,
+      "mean_signed": 0.07761401284224702,
+      "hit_rate": 0.5732647814910026
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 461,
+      "mean_raw": 0.003072256031471131,
+      "mean_signed": -0.003072256031471131,
+      "hit_rate": 0.5488069414316703
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 446,
+      "mean_raw": 0.0011740092130297346,
+      "mean_signed": -0.0011740092130297346,
+      "hit_rate": 0.6098654708520179
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 452,
+      "mean_raw": -0.004064258959649328,
+      "mean_signed": -0.004064258959649328,
+      "hit_rate": 0.40486725663716816
+    },
+    {
+      "symbol": "SUIUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 452,
+      "mean_raw": -0.0028092415849897243,
+      "mean_signed": -0.0028092415849897243,
+      "hit_rate": 0.37610619469026546
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 261,
+      "mean_raw": 0.014522870822063383,
+      "mean_signed": 0.014522870822063383,
+      "hit_rate": 0.47126436781609193
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 261,
+      "mean_raw": 0.046476828677906874,
+      "mean_signed": 0.046476828677906874,
+      "hit_rate": 0.44061302681992337
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 259,
+      "mean_raw": 0.022307555454589012,
+      "mean_signed": -0.022307555454589012,
+      "hit_rate": 0.4555984555984556
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 259,
+      "mean_raw": 0.1001087721286271,
+      "mean_signed": -0.1001087721286271,
+      "hit_rate": 0.4362934362934363
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 481,
+      "mean_raw": 0.0030250004726392263,
+      "mean_signed": 0.0030250004726392263,
+      "hit_rate": 0.4490644490644491
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 481,
+      "mean_raw": 0.011652667372289035,
+      "mean_signed": 0.011652667372289035,
+      "hit_rate": 0.4365904365904366
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 58,
+      "mean_raw": -0.02748050933306443,
+      "mean_signed": -0.02748050933306443,
+      "hit_rate": 0.2413793103448276
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 58,
+      "mean_raw": -0.03543012646339856,
+      "mean_signed": -0.03543012646339856,
+      "hit_rate": 0.39655172413793105
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 223,
+      "mean_raw": -0.019260811815525053,
+      "mean_signed": 0.019260811815525053,
+      "hit_rate": 0.6053811659192825
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 208,
+      "mean_raw": -0.07208964457821163,
+      "mean_signed": 0.07208964457821163,
+      "hit_rate": 0.6490384615384616
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 143,
+      "mean_raw": -0.0070753865239876,
+      "mean_signed": -0.0070753865239876,
+      "hit_rate": 0.42657342657342656
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 143,
+      "mean_raw": -0.0627547713870137,
+      "mean_signed": -0.0627547713870137,
+      "hit_rate": 0.3706293706293706
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 319,
+      "mean_raw": 0.006885892612040144,
+      "mean_signed": 0.006885892612040144,
+      "hit_rate": 0.42946708463949845
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 319,
+      "mean_raw": 0.031584655015851344,
+      "mean_signed": 0.031584655015851344,
+      "hit_rate": 0.43260188087774293
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 482,
+      "mean_raw": 0.0030757174852208843,
+      "mean_signed": -0.0030757174852208843,
+      "hit_rate": 0.524896265560166
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 467,
+      "mean_raw": 0.023412261047208567,
+      "mean_signed": -0.023412261047208567,
+      "hit_rate": 0.5310492505353319
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 624,
+      "mean_raw": 0.00071032845257891,
+      "mean_signed": 0.00071032845257891,
+      "hit_rate": 0.4439102564102564
+    },
+    {
+      "symbol": "ADAUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 624,
+      "mean_raw": -0.005399037343384509,
+      "mean_signed": -0.005399037343384509,
+      "hit_rate": 0.421474358974359
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 349,
+      "mean_raw": 0.014835986425527395,
+      "mean_signed": 0.014835986425527395,
+      "hit_rate": 0.4871060171919771
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 349,
+      "mean_raw": 0.05447707990266713,
+      "mean_signed": 0.05447707990266713,
+      "hit_rate": 0.5300859598853869
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 308,
+      "mean_raw": -0.0017540033913007944,
+      "mean_signed": 0.0017540033913007944,
+      "hit_rate": 0.5
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 308,
+      "mean_raw": -0.006416431525847301,
+      "mean_signed": 0.006416431525847301,
+      "hit_rate": 0.6038961038961039
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 344,
+      "mean_raw": 0.008236769259046007,
+      "mean_signed": 0.008236769259046007,
+      "hit_rate": 0.4796511627906977
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 344,
+      "mean_raw": 0.029844679006595504,
+      "mean_signed": 0.029844679006595504,
+      "hit_rate": 0.4622093023255814
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 90,
+      "mean_raw": 0.028834781086044182,
+      "mean_signed": 0.028834781086044182,
+      "hit_rate": 0.5111111111111111
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 90,
+      "mean_raw": 0.0952462162950069,
+      "mean_signed": 0.0952462162950069,
+      "hit_rate": 0.5444444444444444
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 170,
+      "mean_raw": -0.017865406090601447,
+      "mean_signed": 0.017865406090601447,
+      "hit_rate": 0.611764705882353
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 155,
+      "mean_raw": 0.0038465830514058746,
+      "mean_signed": -0.0038465830514058746,
+      "hit_rate": 0.432258064516129
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 164,
+      "mean_raw": 0.004353368942623129,
+      "mean_signed": 0.004353368942623129,
+      "hit_rate": 0.4268292682926829
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 164,
+      "mean_raw": -0.030294990252622334,
+      "mean_signed": -0.030294990252622334,
+      "hit_rate": 0.36585365853658536
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 439,
+      "mean_raw": 0.017705898770508058,
+      "mean_signed": 0.017705898770508058,
+      "hit_rate": 0.4920273348519362
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 439,
+      "mean_raw": 0.06283521720405796,
+      "mean_signed": 0.06283521720405796,
+      "hit_rate": 0.5330296127562643
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 478,
+      "mean_raw": -0.007484000167202703,
+      "mean_signed": 0.007484000167202703,
+      "hit_rate": 0.5397489539748954
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 463,
+      "mean_raw": -0.002980649107976366,
+      "mean_signed": 0.002980649107976366,
+      "hit_rate": 0.5464362850971922
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 508,
+      "mean_raw": 0.0069830730939016115,
+      "mean_signed": 0.0069830730939016115,
+      "hit_rate": 0.4625984251968504
+    },
+    {
+      "symbol": "UNIUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 508,
+      "mean_raw": 0.010429510190627546,
+      "mean_signed": 0.010429510190627546,
+      "hit_rate": 0.4311023622047244
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 42,
+      "mean_raw": -0.018021911784424336,
+      "mean_signed": -0.018021911784424336,
+      "hit_rate": 0.4523809523809524
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 42,
+      "mean_raw": -0.007518733711594233,
+      "mean_signed": -0.007518733711594233,
+      "hit_rate": 0.42857142857142855
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 0,
+      "mean_raw": null,
+      "mean_signed": null,
+      "hit_rate": null
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 0,
+      "mean_raw": null,
+      "mean_signed": null,
+      "hit_rate": null
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 78,
+      "mean_raw": 0.03735076187242896,
+      "mean_signed": 0.03735076187242896,
+      "hit_rate": 0.6282051282051282
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 78,
+      "mean_raw": 0.057767262104783425,
+      "mean_signed": 0.057767262104783425,
+      "hit_rate": 0.6282051282051282
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 176,
+      "mean_raw": 0.006698846674528373,
+      "mean_signed": 0.006698846674528373,
+      "hit_rate": 0.4602272727272727
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 176,
+      "mean_raw": 0.026226608507829898,
+      "mean_signed": 0.026226608507829898,
+      "hit_rate": 0.5227272727272727
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 117,
+      "mean_raw": 0.02445831678254952,
+      "mean_signed": -0.02445831678254952,
+      "hit_rate": 0.4700854700854701
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 102,
+      "mean_raw": 0.061073864316936316,
+      "mean_signed": -0.061073864316936316,
+      "hit_rate": 0.5196078431372549
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 131,
+      "mean_raw": -0.0007688571669104484,
+      "mean_signed": -0.0007688571669104484,
+      "hit_rate": 0.4122137404580153
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 131,
+      "mean_raw": 0.04493627598984644,
+      "mean_signed": 0.04493627598984644,
+      "hit_rate": 0.46564885496183206
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 218,
+      "mean_raw": 0.001936131742069597,
+      "mean_signed": 0.001936131742069597,
+      "hit_rate": 0.45871559633027525
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 218,
+      "mean_raw": 0.019725212300417908,
+      "mean_signed": 0.019725212300417908,
+      "hit_rate": 0.5045871559633027
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 117,
+      "mean_raw": 0.02445831678254952,
+      "mean_signed": -0.02445831678254952,
+      "hit_rate": 0.4700854700854701
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 102,
+      "mean_raw": 0.061073864316936316,
+      "mean_signed": -0.061073864316936316,
+      "hit_rate": 0.5196078431372549
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 209,
+      "mean_raw": 0.013457603527197087,
+      "mean_signed": 0.013457603527197087,
+      "hit_rate": 0.49282296650717705
+    },
+    {
+      "symbol": "HYPEUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 209,
+      "mean_raw": 0.049724873678674605,
+      "mean_signed": 0.049724873678674605,
+      "hit_rate": 0.5263157894736842
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 352,
+      "mean_raw": 0.013690707914273433,
+      "mean_signed": 0.013690707914273433,
+      "hit_rate": 0.4772727272727273
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 352,
+      "mean_raw": 0.05125100624674366,
+      "mean_signed": 0.05125100624674366,
+      "hit_rate": 0.4375
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 258,
+      "mean_raw": 0.010320958830304065,
+      "mean_signed": -0.010320958830304065,
+      "hit_rate": 0.4844961240310077
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 258,
+      "mean_raw": 0.02281179289319765,
+      "mean_signed": -0.02281179289319765,
+      "hit_rate": 0.4883720930232558
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 391,
+      "mean_raw": 0.010528996009663063,
+      "mean_signed": 0.010528996009663063,
+      "hit_rate": 0.5140664961636828
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 391,
+      "mean_raw": 0.04818419696712458,
+      "mean_signed": 0.04818419696712458,
+      "hit_rate": 0.5728900255754475
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 93,
+      "mean_raw": 0.016663899093900102,
+      "mean_signed": 0.016663899093900102,
+      "hit_rate": 0.44086021505376344
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 93,
+      "mean_raw": 0.03384301115228846,
+      "mean_signed": 0.03384301115228846,
+      "hit_rate": 0.5376344086021505
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 144,
+      "mean_raw": -0.018827551449225877,
+      "mean_signed": 0.018827551449225877,
+      "hit_rate": 0.5763888888888888
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 129,
+      "mean_raw": -0.06444201741748815,
+      "mean_signed": 0.06444201741748815,
+      "hit_rate": 0.7209302325581395
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 187,
+      "mean_raw": -0.010835602553433866,
+      "mean_signed": -0.010835602553433866,
+      "hit_rate": 0.47058823529411764
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 187,
+      "mean_raw": -0.030348501792457846,
+      "mean_signed": -0.030348501792457846,
+      "hit_rate": 0.46524064171123
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 445,
+      "mean_raw": 0.014312071464172939,
+      "mean_signed": 0.014312071464172939,
+      "hit_rate": 0.4696629213483146
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 445,
+      "mean_raw": 0.04761293086745303,
+      "mean_signed": 0.04761293086745303,
+      "hit_rate": 0.4584269662921348
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 402,
+      "mean_raw": -0.00012029858325889767,
+      "mean_signed": 0.00012029858325889767,
+      "hit_rate": 0.5174129353233831
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 387,
+      "mean_raw": -0.006272810543697612,
+      "mean_signed": 0.006272810543697612,
+      "hit_rate": 0.5658914728682171
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 578,
+      "mean_raw": 0.003616920003955234,
+      "mean_signed": 0.003616920003955234,
+      "hit_rate": 0.5
+    },
+    {
+      "symbol": "LINKUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 578,
+      "mean_raw": 0.022776559133142034,
+      "mean_signed": 0.022776559133142034,
+      "hit_rate": 0.5380622837370242
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 412,
+      "mean_raw": 0.009269674933555768,
+      "mean_signed": 0.009269674933555768,
+      "hit_rate": 0.5169902912621359
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 412,
+      "mean_raw": 0.03248884771716056,
+      "mean_signed": 0.03248884771716056,
+      "hit_rate": 0.5145631067961165
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 220,
+      "mean_raw": -5.561975376067982e-05,
+      "mean_signed": 5.561975376067982e-05,
+      "hit_rate": 0.41818181818181815
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 220,
+      "mean_raw": -0.017608420670638735,
+      "mean_signed": 0.017608420670638735,
+      "hit_rate": 0.6772727272727272
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 369,
+      "mean_raw": 0.013794168802490374,
+      "mean_signed": 0.013794168802490374,
+      "hit_rate": 0.5447154471544715
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 369,
+      "mean_raw": 0.0647189165379174,
+      "mean_signed": 0.0647189165379174,
+      "hit_rate": 0.5799457994579946
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 99,
+      "mean_raw": 0.004803941920084238,
+      "mean_signed": 0.004803941920084238,
+      "hit_rate": 0.45454545454545453
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 99,
+      "mean_raw": 0.030993684086199735,
+      "mean_signed": 0.030993684086199735,
+      "hit_rate": 0.5252525252525253
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 150,
+      "mean_raw": -0.030581055712862966,
+      "mean_signed": 0.030581055712862966,
+      "hit_rate": 0.7266666666666667
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 135,
+      "mean_raw": -0.07882800161178903,
+      "mean_signed": 0.07882800161178903,
+      "hit_rate": 0.6962962962962963
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 175,
+      "mean_raw": 0.002701176755026352,
+      "mean_signed": 0.002701176755026352,
+      "hit_rate": 0.4742857142857143
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 175,
+      "mean_raw": -0.02902625129292941,
+      "mean_signed": -0.02902625129292941,
+      "hit_rate": 0.4857142857142857
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 511,
+      "mean_raw": 0.008404493782217838,
+      "mean_signed": 0.008404493782217838,
+      "hit_rate": 0.5048923679060665
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 511,
+      "mean_raw": 0.03219917805088831,
+      "mean_signed": 0.03219917805088831,
+      "hit_rate": 0.5166340508806262
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 370,
+      "mean_raw": -0.012430796493937279,
+      "mean_signed": 0.012430796493937279,
+      "hit_rate": 0.5432432432432432
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 355,
+      "mean_raw": -0.040889106380653635,
+      "mean_signed": 0.040889106380653635,
+      "hit_rate": 0.6845070422535211
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 544,
+      "mean_raw": 0.010225651140162795,
+      "mean_signed": 0.010225651140162795,
+      "hit_rate": 0.5220588235294118
+    },
+    {
+      "symbol": "ETHUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 544,
+      "mean_raw": 0.03456192320997956,
+      "mean_signed": 0.03456192320997956,
+      "hit_rate": 0.5496323529411765
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 475,
+      "mean_raw": 0.008265029676960196,
+      "mean_signed": 0.008265029676960196,
+      "hit_rate": 0.5052631578947369
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 475,
+      "mean_raw": 0.045133884004634445,
+      "mean_signed": 0.045133884004634445,
+      "hit_rate": 0.5431578947368421
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 161,
+      "mean_raw": 0.017937949096249847,
+      "mean_signed": -0.017937949096249847,
+      "hit_rate": 0.36024844720496896
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 161,
+      "mean_raw": 0.048765723048114884,
+      "mean_signed": -0.048765723048114884,
+      "hit_rate": 0.36024844720496896
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 365,
+      "mean_raw": 0.01207730589683747,
+      "mean_signed": 0.01207730589683747,
+      "hit_rate": 0.5753424657534246
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 365,
+      "mean_raw": 0.03839427022591892,
+      "mean_signed": 0.03839427022591892,
+      "hit_rate": 0.6219178082191781
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 103,
+      "mean_raw": -0.0007842286808576347,
+      "mean_signed": -0.0007842286808576347,
+      "hit_rate": 0.4563106796116505
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 103,
+      "mean_raw": -0.028317143075129943,
+      "mean_signed": -0.028317143075129943,
+      "hit_rate": 0.3883495145631068
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 150,
+      "mean_raw": -0.018400048335987344,
+      "mean_signed": 0.018400048335987344,
+      "hit_rate": 0.6066666666666667
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 135,
+      "mean_raw": -0.03677318992744478,
+      "mean_signed": 0.03677318992744478,
+      "hit_rate": 0.6888888888888889
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 171,
+      "mean_raw": 0.0006445012971481456,
+      "mean_signed": 0.0006445012971481456,
+      "hit_rate": 0.4327485380116959
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 171,
+      "mean_raw": -0.00988439462536519,
+      "mean_signed": -0.00988439462536519,
+      "hit_rate": 0.4502923976608187
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 578,
+      "mean_raw": 0.006652445575134527,
+      "mean_signed": 0.006652445575134527,
+      "hit_rate": 0.49653979238754326
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 578,
+      "mean_raw": 0.03204486014785982,
+      "mean_signed": 0.03204486014785982,
+      "hit_rate": 0.5155709342560554
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 311,
+      "mean_raw": 0.00041158377523512754,
+      "mean_signed": -0.00041158377523512754,
+      "hit_rate": 0.4790996784565916
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 296,
+      "mean_raw": 0.009753043143721121,
+      "mean_signed": -0.009753043143721121,
+      "hit_rate": 0.5101351351351351
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 536,
+      "mean_raw": 0.00842989995178733,
+      "mean_signed": 0.00842989995178733,
+      "hit_rate": 0.5298507462686567
+    },
+    {
+      "symbol": "BTCUSDT",
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 536,
+      "mean_raw": 0.02299193498418462,
+      "mean_signed": 0.02299193498418462,
+      "hit_rate": 0.5671641791044776
+    }
+  ],
+  "pooled": [
+    {
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 3436,
+      "mean_signed": 0.017509907640048422
+    },
+    {
+      "sample": "in_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 3436,
+      "mean_signed": 0.07118026896151781
+    },
+    {
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 2485,
+      "mean_signed": -0.012448286567646615
+    },
+    {
+      "sample": "in_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 2485,
+      "mean_signed": -0.0464736713821244
+    },
+    {
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 4086,
+      "mean_signed": 0.006866734240614657
+    },
+    {
+      "sample": "in_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 4086,
+      "mean_signed": 0.035108067685284454
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 1060,
+      "mean_signed": 0.011387853252912835
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 1060,
+      "mean_signed": 0.0439113909382812
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 1792,
+      "mean_signed": 0.013883249589387251
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 1627,
+      "mean_signed": 0.03480246569784728
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 1812,
+      "mean_signed": -0.0007148133725337248
+    },
+    {
+      "sample": "out_of_sample",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 1812,
+      "mean_signed": -0.02068285728349814
+    },
+    {
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_5",
+      "n": 4496,
+      "mean_signed": 0.016066540724931938
+    },
+    {
+      "sample": "full",
+      "regime": "long",
+      "horizon": "fwd_20",
+      "n": 4496,
+      "mean_signed": 0.06475121853788997
+    },
+    {
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_5",
+      "n": 4277,
+      "mean_signed": -0.001415760780084142
+    },
+    {
+      "sample": "full",
+      "regime": "short",
+      "horizon": "fwd_20",
+      "n": 4112,
+      "mean_signed": -0.014315044186328216
+    },
+    {
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_5",
+      "n": 5898,
+      "mean_signed": 0.004537510050206915
+    },
+    {
+      "sample": "full",
+      "regime": "flat",
+      "horizon": "fwd_20",
+      "n": 5898,
+      "mean_signed": 0.017967824205556742
+    }
+  ]
+}

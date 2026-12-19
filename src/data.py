@@ -164,7 +164,53 @@ def add_hourly_features(hourly: pd.DataFrame, cfg: dict) -> pd.DataFrame:
     df.loc[~contiguous, ["donchian_high", "donchian_low", "vol_ma", "vol_ratio"]] = np.nan
     df["prev_close"] = df["close"].shift(1)
     df["prev_ema20"] = df["ema20"].shift(1)
+    df["prev_low"] = df["low"].shift(1)
+    df["prev_high"] = df["high"].shift(1)
     return df
+
+
+def label_daily_regime(daily: pd.DataFrame, cfg: dict) -> pd.DataFrame:
+    st = cfg["strategy"]
+    look = int(st.get("regime_lookback", 20))
+    d = daily.copy()
+    d["ema_fast"] = ema(d["close"], st["ema_fast"])
+    d["ema_slow"] = ema(d["close"], st["ema_slow"])
+    d["hh"] = d["high"].rolling(look, min_periods=look).max()
+    d["ll"] = d["low"].rolling(look, min_periods=look).min()
+    d["hh_prev"] = d["hh"].shift(look)
+    d["ll_prev"] = d["ll"].shift(look)
+    long_ok = (
+        d["complete"]
+        & (d["close"] > d["ema_slow"])
+        & (d["ema_fast"] > d["ema_slow"])
+        & (d["hh"] > d["hh_prev"])
+    )
+    short_ok = (
+        d["complete"]
+        & (d["close"] < d["ema_slow"])
+        & (d["ema_fast"] < d["ema_slow"])
+        & (d["ll"] < d["ll_prev"])
+    )
+    d["direction"] = 0
+    d.loc[long_ok, "direction"] = 1
+    d.loc[short_ok, "direction"] = -1
+    d["fwd_5"] = d["close"].shift(-5) / d["close"] - 1.0
+    d["fwd_20"] = d["close"].shift(-20) / d["close"] - 1.0
+    return d
+
+
+def attach_daily_regime(hourly: pd.DataFrame, daily: pd.DataFrame, cfg: dict, prefix: str = "") -> pd.DataFrame:
+    d = label_daily_regime(daily, cfg)
+    d["usable_from"] = d["day"] + pd.Timedelta(days=1)
+    use = d[["usable_from", "direction", "complete"]].rename(
+        columns={"direction": f"{prefix}direction", "complete": f"{prefix}daily_complete"}
+    )
+    h = hourly.copy()
+    h["dt"] = pd.to_datetime(h["open_time"], unit="ms", utc=True)
+    h["day"] = h["dt"].dt.floor("D")
+    merged = h.merge(use, left_on="day", right_on="usable_from", how="left")
+    merged[f"{prefix}direction"] = merged[f"{prefix}direction"].fillna(0).astype(int)
+    return merged.drop(columns=["usable_from"])
 
 
 def attach_daily_direction(hourly: pd.DataFrame, daily: pd.DataFrame, cfg: dict, prefix: str = "") -> pd.DataFrame:
