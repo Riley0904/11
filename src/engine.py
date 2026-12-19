@@ -26,6 +26,7 @@ class Position:
     fees: float = 0.0
     funding: float = 0.0
     slip_cost: float = 0.0
+    exit_style: str = "trend"
 
 
 @dataclass
@@ -108,6 +109,40 @@ def _close_position(book: Book, pos: Position, raw_price: float, fill_time: int,
     del book.positions[pos.symbol]
 
 
+def pocket_take_price(side: int, entry: float, atr: float, window: list[tuple[float, float]], cfg: dict) -> float:
+    """Pocket take-profit from the last closed 1h window. window items are (high, low)."""
+    look_bps = float(cfg["strategy"].get("pocket_min_bps", 50.0))
+    lift_atr = float(cfg["strategy"].get("pocket_lift_atr", 0.5))
+    floor_atr = float(cfg["strategy"].get("pocket_floor_atr", 1.0))
+    min_dist = entry * look_bps / 10000.0
+    if side == -1:
+        cands = [low for _high, low in window if low < entry]
+        if not cands:
+            dist = floor_atr * atr
+        else:
+            dist = entry - max(cands)
+            if dist < min_dist or dist < lift_atr * atr:
+                dist = max(floor_atr * atr, min_dist)
+        return entry - dist
+    cands = [high for high, _low in window if high > entry]
+    if not cands:
+        dist = floor_atr * atr
+    else:
+        dist = min(cands) - entry
+        if dist < min_dist or dist < lift_atr * atr:
+            dist = max(floor_atr * atr, min_dist)
+    return entry + dist
+
+
+def _recent_1h_window(pocket_src: dict | None, symbol: str, fill_time: int, lookback: int) -> list[tuple[float, float]]:
+    if not pocket_src or symbol not in pocket_src:
+        return []
+    rows = pocket_src[symbol]
+    closed = [r for r in rows if r[0] < fill_time]
+    chosen = closed[-lookback:]
+    return [(r[1], r[2]) for r in chosen]
+
+
 def _open_position(
     book: Book,
     symbol: str,
@@ -118,6 +153,7 @@ def _open_position(
     atr: float,
     equity: float,
     cfg: dict,
+    pocket_src: dict | None = None,
 ) -> bool:
     if symbol in book.positions:
         return False
@@ -146,6 +182,14 @@ def _open_position(
     else:
         stop = px + stop_atr * atr
         take = px - take_atr * atr if use_take else float("-inf")
+    if cfg["strategy"].get("take_mode") == "pocket":
+        window = _recent_1h_window(
+            pocket_src,
+            symbol,
+            fill_time,
+            int(cfg["strategy"].get("pocket_lookback", 8)),
+        )
+        take = pocket_take_price(side, px, atr, window, cfg)
     book.positions[symbol] = Position(
         symbol=symbol,
         side=side,
@@ -159,6 +203,7 @@ def _open_position(
         atr=atr,
         fees=fee,
         slip_cost=qty * abs(px - raw_price),
+        exit_style=str(cfg["strategy"].get("exit_style", "trend")),
     )
     return True
 
@@ -181,6 +226,62 @@ def generate_signals(hourly: dict, cfg: dict, hypothesis: str) -> dict[str, dict
                 long_m = long_m & (d["btc_direction"] == 1)
                 short_m = short_m & (d["btc_direction"] == -1)
         elif hypothesis == "R1":
+            long_m = (
+                atr_ok
+                & (d["direction"] == 1)
+                & (d["prev_low"] <= d["prev_ema20"])
+                & (d["close"] > d["ema20"])
+                & (d["close"] > d["open"])
+            )
+            short_m = (
+                atr_ok
+                & (d["direction"] == -1)
+                & (d["prev_high"] >= d["prev_ema20"])
+                & (d["close"] < d["ema20"])
+                & (d["close"] < d["open"])
+            )
+        elif hypothesis == "M1":
+            long_m = (
+                atr_ok
+                & (d["direction"] == 0)
+                & (d["prev_zscore"] < -2.0)
+                & (d["zscore"] > -2.0)
+                & (d["zscore"] < 0.0)
+                & (d["close"] > d["open"])
+            )
+            short_m = (
+                atr_ok
+                & (d["direction"] == 0)
+                & (d["prev_zscore"] > 2.0)
+                & (d["zscore"] < 2.0)
+                & (d["zscore"] > 0.0)
+                & (d["close"] < d["open"])
+            )
+        elif hypothesis == "M2":
+            long_m = atr_ok & (d["direction"] == 1) & (d["close"] > d["donchian_high"])
+            short_m = atr_ok & (d["direction"] == -1) & (d["close"] < d["donchian_low"])
+        elif hypothesis == "M3":
+            trend_long = atr_ok & (d["direction"] == 1) & (d["close"] > d["donchian_high"])
+            trend_short = atr_ok & (d["direction"] == -1) & (d["close"] < d["donchian_low"])
+            fade_long = (
+                atr_ok
+                & (d["direction"] == 0)
+                & (d["prev_zscore"] < -2.0)
+                & (d["zscore"] > -2.0)
+                & (d["zscore"] < 0.0)
+                & (d["close"] > d["open"])
+            )
+            fade_short = (
+                atr_ok
+                & (d["direction"] == 0)
+                & (d["prev_zscore"] > 2.0)
+                & (d["zscore"] < 2.0)
+                & (d["zscore"] > 0.0)
+                & (d["close"] < d["open"])
+            )
+            long_m = trend_long | fade_long
+            short_m = trend_short | fade_short
+        elif hypothesis == "M4":
             long_m = (
                 atr_ok
                 & (d["direction"] == 1)
@@ -241,11 +342,12 @@ def _index_frames(hourly: dict) -> dict:
 def _funding_map(funding: dict) -> dict:
     out = {}
     for symbol, df in funding.items():
-        mp = {}
+        rows = []
         if df is not None and not df.empty:
             for r in df.itertuples(index=False):
-                mp[int(r.calc_time)] = float(r.last_funding_rate)
-        out[symbol] = mp
+                rows.append((int(r.calc_time), float(r.last_funding_rate)))
+        rows.sort()
+        out[symbol] = rows
     return out
 
 
@@ -256,6 +358,7 @@ def run_backtest(
     cfg: dict,
     hypothesis: str = "H1",
     signal_override: dict | None = None,
+    pocket_src: dict | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     frames = _index_frames(hourly)
     fund = _funding_map(funding)
@@ -269,6 +372,7 @@ def run_backtest(
     max_hold = int(cfg["strategy"].get("max_hold_bars") or 0)
     exit_on_ema_cross = bool(cfg["strategy"].get("exit_on_ema_cross", False))
     prev_close_marks: dict[str, float] = {}
+    fund_idx = {symbol: 0 for symbol in fund}
 
     for i, t in enumerate(times):
         t = int(t)
@@ -280,14 +384,20 @@ def run_backtest(
                 bars[symbol] = bar
                 open_marks[symbol] = float(bar.open)
 
+        next_bound = int(times[i + 1]) if i + 1 < len(times) else t + 1
         for symbol, pos in list(book.positions.items()):
-            rate = fund.get(symbol, {}).get(t)
-            if rate is None:
-                continue
+            events = fund.get(symbol, [])
+            idx = fund_idx.get(symbol, 0)
             px = open_marks.get(symbol, pos.entry_price)
-            payment = -pos.side * pos.qty * px * rate
-            book.cash += payment
-            pos.funding += payment
+            while idx < len(events) and events[idx][0] < t:
+                idx += 1
+            while idx < len(events) and events[idx][0] < next_bound:
+                rate = events[idx][1]
+                payment = -pos.side * pos.qty * px * rate
+                book.cash += payment
+                pos.funding += payment
+                idx += 1
+            fund_idx[symbol] = idx
 
         for symbol, reason in list(pending_exits.items()):
             pos = book.positions.get(symbol)
@@ -302,6 +412,11 @@ def run_backtest(
             bar = bars.get(pend.symbol)
             if bar is None:
                 continue
+            open_cfg = cfg
+            if cfg["strategy"].get("exit_style") == "auto":
+                open_cfg = dict(cfg)
+                open_cfg["strategy"] = dict(cfg["strategy"])
+                open_cfg["strategy"]["exit_style"] = "fade" if int(getattr(bar, "direction", 0) or 0) == 0 else "trend"
             opened = _open_position(
                 book,
                 pend.symbol,
@@ -311,7 +426,8 @@ def run_backtest(
                 pend.signal_time,
                 pend.atr,
                 equity_for_size,
-                cfg,
+                open_cfg,
+                pocket_src=pocket_src,
             )
             if opened:
                 equity_for_size = _mark_equity(book, open_marks)
@@ -376,18 +492,31 @@ def run_backtest(
             signal_time = int(bar.close_time)
             direction = int(getattr(bar, "direction", 0) or 0)
             ema20 = getattr(bar, "ema20", None)
+            zscore = getattr(bar, "zscore", None)
             if pos is not None:
+                style = pos.exit_style
                 if max_hold > 0 and pos.hold_bars >= max_hold:
                     pending_exits[symbol] = "max_hold"
-                elif direction != pos.side:
+                elif style == "fade" and direction != 0:
+                    pending_exits[symbol] = "regime_left_flat"
+                elif style != "fade" and direction != pos.side:
                     pending_exits[symbol] = "direction_off"
                 elif (
-                    exit_on_ema_cross
+                    style != "fade"
+                    and exit_on_ema_cross
                     and ema20 is not None
                     and pd.notna(ema20)
                     and ((pos.side == 1 and float(bar.close) < float(ema20)) or (pos.side == -1 and float(bar.close) > float(ema20)))
                 ):
                     pending_exits[symbol] = "structure_fail"
+                elif (
+                    style == "fade"
+                    and zscore is not None
+                    and pd.notna(zscore)
+                    and cfg["strategy"].get("take_mode") != "pocket"
+                    and ((pos.side == 1 and float(zscore) >= 0.0) or (pos.side == -1 and float(zscore) <= 0.0))
+                ):
+                    pending_exits[symbol] = "mean_revert"
                 elif sig is not None and sig[0] == -pos.side:
                     pending_exits[symbol] = "reverse"
                     candidates.append(Pending(symbol, sig[0], signal_time, sig[1], sig[2], reverse=True))

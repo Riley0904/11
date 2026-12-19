@@ -158,15 +158,46 @@ def add_hourly_features(hourly: pd.DataFrame, cfg: dict) -> pd.DataFrame:
     df["donchian_low"] = df["low"].shift(1).rolling(st["donchian"], min_periods=st["donchian"]).min()
     df["vol_ma"] = df["volume"].shift(1).rolling(st["volume_ma"], min_periods=st["volume_ma"]).mean()
     df["vol_ratio"] = df["volume"] / df["vol_ma"]
-    # Window must be contiguous hours; otherwise features stay unusable.
+    # Window must be contiguous bars; otherwise features stay unusable.
+    bar_ms = int(df["open_time"].diff().median()) if len(df) > 2 else HOUR_MS
     expected = df["open_time"] - df["open_time"].shift(st["donchian"])
-    contiguous = expected == st["donchian"] * HOUR_MS
+    contiguous = expected == st["donchian"] * bar_ms
     df.loc[~contiguous, ["donchian_high", "donchian_low", "vol_ma", "vol_ratio"]] = np.nan
     df["prev_close"] = df["close"].shift(1)
     df["prev_ema20"] = df["ema20"].shift(1)
     df["prev_low"] = df["low"].shift(1)
     df["prev_high"] = df["high"].shift(1)
+    sma = df["close"].rolling(20, min_periods=20).mean()
+    std = df["close"].rolling(20, min_periods=20).std()
+    df["zscore"] = (df["close"] - sma) / std.replace(0, np.nan)
+    df["prev_zscore"] = df["zscore"].shift(1)
+    bar_ms = int(df["open_time"].diff().median()) if len(df) > 2 else HOUR_MS
+    expected_z = df["open_time"] - df["open_time"].shift(20)
+    df.loc[expected_z != 20 * bar_ms, ["zscore", "prev_zscore"]] = np.nan
     return df
+
+
+def resample_complete_bars(hourly: pd.DataFrame, hours: int) -> pd.DataFrame:
+    if hourly.empty:
+        return hourly
+    tmp = hourly.copy()
+    tmp["dt"] = pd.to_datetime(tmp["open_time"], unit="ms", utc=True)
+    tmp["bucket"] = tmp["dt"].dt.floor(f"{hours}h")
+    grouped = tmp.groupby("bucket", sort=True)
+    out = grouped.agg(
+        open=("open", "first"),
+        high=("high", "max"),
+        low=("low", "min"),
+        close=("close", "last"),
+        volume=("volume", "sum"),
+        bars=("open_time", "count"),
+        first_open=("open_time", "min"),
+        last_close=("close_time", "max"),
+    ).reset_index()
+    out = out[out["bars"] == hours].copy()
+    out["open_time"] = out["first_open"].astype("int64")
+    out["close_time"] = out["last_close"].astype("int64")
+    return out[["open_time", "open", "high", "low", "close", "volume", "close_time"]].reset_index(drop=True)
 
 
 def label_daily_regime(daily: pd.DataFrame, cfg: dict) -> pd.DataFrame:

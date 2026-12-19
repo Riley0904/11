@@ -16,3 +16,11 @@ PYTHONPATH=. python3 run_r1.py
 ```
 
 结果在 `outputs_r1/`。
+
+换组合挖掘 M1–M4，止盈用口袋规则，见 `PRE_REGISTER_MINE.md`：
+
+```bash
+PYTHONPATH=. python3 run_mine.py
+```
+
+结果在 `outputs_mine/`。
