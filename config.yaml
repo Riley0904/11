@@ -1,0 +1,58 @@
+seed: 42
+
+data:
+  base_url: "https://data.binance.vision"
+  market: "futures/um"
+  start: "2023-01-01T00:00:00Z"
+  end: "2026-12-01T00:00:00Z"
+  interval: "1h"
+  trade_symbols:
+    - XRPUSDT
+    - DOGEUSDT
+    - SOLUSDT
+    - BNBUSDT
+    - ZECUSDT
+    - SUIUSDT
+    - ADAUSDT
+    - UNIUSDT
+    - HYPEUSDT
+    - LINKUSDT
+    - ETHUSDT
+  benchmark: BTCUSDT
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+strategy:
+  name: H1
+  ema_fast: 20
+  ema_slow: 50
+  donchian: 20
+  volume_ma: 20
+  volume_mult: 1.5
+  atr_period: 14
+  stop_atr: 1.5
+  take_atr: 3.0
+  max_hold_bars: 48
+  pullback_ema: 20
+  pullback_volume_mult: 1.2
+
+portfolio:
+  initial_equity: 10000.0
+  margin_frac: 0.10
+  leverage: 3.0
+  max_positions: 3
+  max_per_symbol: 1
+  mmr: 0.005
+
+costs:
+  taker_fee: 0.0005
+  maker_fee: 0.0002
+  slippage: 0.0005
+  use_taker: true
+
+split:
+  in_sample_frac: 0.70
+
+report:
+  min_trades: 100
+  output_dir: "outputs"

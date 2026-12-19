@@ -1,0 +1,275 @@
+"""Load archives, quality checks, indicators. No silent fill."""
+
+from __future__ import annotations
+
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+import yaml
+
+ROOT = Path(__file__).resolve().parents[1]
+HOUR_MS = 3_600_000
+DAY_MS = 86_400_000
+
+
+def load_config() -> dict:
+    with open(ROOT / "config.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+def _read_csvs(folder: Path) -> pd.DataFrame:
+    files = sorted(folder.glob("*.csv"))
+    if not files:
+        return pd.DataFrame()
+    frames = [pd.read_csv(p) for p in files]
+    return pd.concat(frames, ignore_index=True)
+
+
+def load_symbol_klines(symbol: str, cfg: dict) -> pd.DataFrame:
+    folder = ROOT / cfg["data"]["raw_dir"] / "klines" / symbol
+    df = _read_csvs(folder)
+    if df.empty:
+        return df
+    start_ms = int(pd.Timestamp(cfg["data"]["start"]).timestamp() * 1000)
+    end_ms = int(pd.Timestamp(cfg["data"]["end"]).timestamp() * 1000)
+    df = df[(df["open_time"] >= start_ms) & (df["open_time"] < end_ms)].copy()
+    df = df.sort_values("open_time")
+    return df.reset_index(drop=True)
+
+
+def load_symbol_funding(symbol: str, cfg: dict) -> pd.DataFrame:
+    folder = ROOT / cfg["data"]["raw_dir"] / "funding" / symbol
+    df = _read_csvs(folder)
+    if df.empty:
+        return df
+    start_ms = int(pd.Timestamp(cfg["data"]["start"]).timestamp() * 1000)
+    end_ms = int(pd.Timestamp(cfg["data"]["end"]).timestamp() * 1000)
+    df = df[(df["calc_time"] >= start_ms) & (df["calc_time"] < end_ms)].copy()
+    df = df.sort_values("calc_time")
+    return df.reset_index(drop=True)
+
+
+def quality_for_klines(symbol: str, df: pd.DataFrame) -> dict:
+    rec = {
+        "symbol": symbol,
+        "rows": int(len(df)),
+        "first": None,
+        "last": None,
+        "duplicate_timestamps": 0,
+        "gap_count": 0,
+        "missing_bars": 0,
+        "zero_volume": 0,
+        "ohlc_invalid": 0,
+        "listed": False,
+    }
+    if df.empty:
+        return rec
+    rec["listed"] = True
+    rec["first"] = pd.to_datetime(df["open_time"].iloc[0], unit="ms", utc=True).isoformat()
+    rec["last"] = pd.to_datetime(df["open_time"].iloc[-1], unit="ms", utc=True).isoformat()
+    rec["duplicate_timestamps"] = int(df["open_time"].duplicated().sum())
+    times = df["open_time"].drop_duplicates().to_numpy()
+    if len(times) >= 2:
+        delta = np.diff(times)
+        gaps = delta[delta > HOUR_MS]
+        rec["gap_count"] = int(len(gaps))
+        rec["missing_bars"] = int(((gaps // HOUR_MS) - 1).sum()) if len(gaps) else 0
+    rec["zero_volume"] = int((df["volume"] == 0).sum())
+    invalid = (
+        (df["high"] < df["low"])
+        | (df["high"] < df["open"])
+        | (df["high"] < df["close"])
+        | (df["low"] > df["open"])
+        | (df["low"] > df["close"])
+        | df[["open", "high", "low", "close"]].isna().any(axis=1)
+    )
+    rec["ohlc_invalid"] = int(invalid.sum())
+    return rec
+
+
+def quality_for_funding(symbol: str, df: pd.DataFrame) -> dict:
+    rec = {
+        "symbol": symbol,
+        "rows": int(len(df)),
+        "duplicate_timestamps": 0,
+        "gap_count": 0,
+        "missing_prints": 0,
+    }
+    if df.empty:
+        return rec
+    rec["duplicate_timestamps"] = int(df["calc_time"].duplicated().sum())
+    times = df["calc_time"].drop_duplicates().to_numpy()
+    eight = 8 * HOUR_MS
+    if len(times) >= 2:
+        delta = np.diff(times)
+        # Allow 1s jitter already snapped; gap if > 8h + 1h.
+        gaps = delta[delta > eight + HOUR_MS]
+        rec["gap_count"] = int(len(gaps))
+        rec["missing_prints"] = int(((gaps // eight) - 1).sum()) if len(gaps) else 0
+    return rec
+
+
+def ema(series: pd.Series, span: int) -> pd.Series:
+    return series.ewm(span=span, adjust=False, min_periods=span).mean()
+
+
+def wilder_atr(high: pd.Series, low: pd.Series, close: pd.Series, period: int) -> pd.Series:
+    prev_close = close.shift(1)
+    tr = pd.concat(
+        [(high - low).abs(), (high - prev_close).abs(), (low - prev_close).abs()],
+        axis=1,
+    ).max(axis=1)
+    return tr.ewm(alpha=1 / period, adjust=False, min_periods=period).mean()
+
+
+def build_daily_from_hourly(hourly: pd.DataFrame) -> pd.DataFrame:
+    if hourly.empty:
+        return hourly
+    tmp = hourly.copy()
+    tmp["dt"] = pd.to_datetime(tmp["open_time"], unit="ms", utc=True)
+    tmp["day"] = tmp["dt"].dt.floor("D")
+    grouped = tmp.groupby("day", sort=True)
+    daily = grouped.agg(
+        open=("open", "first"),
+        high=("high", "max"),
+        low=("low", "min"),
+        close=("close", "last"),
+        volume=("volume", "sum"),
+        bars=("open_time", "count"),
+        first_open=("open_time", "min"),
+        last_open=("open_time", "max"),
+    ).reset_index()
+    # A UTC day is complete only with 24 hourly bars and covering 00:00 and 23:00.
+    daily["complete"] = (
+        (daily["bars"] == 24)
+        & (daily["first_open"] == (daily["day"].astype("int64") // 10**6))
+        & (daily["last_open"] == (daily["day"].astype("int64") // 10**6 + 23 * HOUR_MS))
+    )
+    return daily
+
+
+def add_hourly_features(hourly: pd.DataFrame, cfg: dict) -> pd.DataFrame:
+    st = cfg["strategy"]
+    df = hourly.copy()
+    df["ema20"] = ema(df["close"], st["pullback_ema"])
+    df["atr"] = wilder_atr(df["high"], df["low"], df["close"], st["atr_period"])
+    df["donchian_high"] = df["high"].shift(1).rolling(st["donchian"], min_periods=st["donchian"]).max()
+    df["donchian_low"] = df["low"].shift(1).rolling(st["donchian"], min_periods=st["donchian"]).min()
+    df["vol_ma"] = df["volume"].shift(1).rolling(st["volume_ma"], min_periods=st["volume_ma"]).mean()
+    df["vol_ratio"] = df["volume"] / df["vol_ma"]
+    # Window must be contiguous hours; otherwise features stay unusable.
+    expected = df["open_time"] - df["open_time"].shift(st["donchian"])
+    contiguous = expected == st["donchian"] * HOUR_MS
+    df.loc[~contiguous, ["donchian_high", "donchian_low", "vol_ma", "vol_ratio"]] = np.nan
+    df["prev_close"] = df["close"].shift(1)
+    df["prev_ema20"] = df["ema20"].shift(1)
+    return df
+
+
+def attach_daily_direction(hourly: pd.DataFrame, daily: pd.DataFrame, cfg: dict, prefix: str = "") -> pd.DataFrame:
+    st = cfg["strategy"]
+    d = daily.copy()
+    d["ema_fast"] = ema(d["close"], st["ema_fast"])
+    d["ema_slow"] = ema(d["close"], st["ema_slow"])
+    long_ok = d["complete"] & (d["close"] > d["ema_fast"]) & (d["ema_fast"] > d["ema_slow"])
+    short_ok = d["complete"] & (d["close"] < d["ema_fast"]) & (d["ema_fast"] < d["ema_slow"])
+    d["direction"] = 0
+    d.loc[long_ok, "direction"] = 1
+    d.loc[short_ok, "direction"] = -1
+    # Direction of day D becomes usable only after D has fully closed, i.e. from D+1 00:00.
+    d["usable_from"] = d["day"] + pd.Timedelta(days=1)
+    use = d[["usable_from", "direction", "complete"]].rename(
+        columns={"direction": f"{prefix}direction", "complete": f"{prefix}daily_complete"}
+    )
+    h = hourly.copy()
+    h["dt"] = pd.to_datetime(h["open_time"], unit="ms", utc=True)
+    h["day"] = h["dt"].dt.floor("D")
+    merged = h.merge(use, left_on="day", right_on="usable_from", how="left")
+    merged[f"{prefix}direction"] = merged[f"{prefix}direction"].fillna(0).astype(int)
+    return merged.drop(columns=["usable_from"])
+
+
+def prepare_universe(cfg: dict) -> tuple[dict, dict, pd.DataFrame, list[dict], list[dict]]:
+    symbols = list(cfg["data"]["trade_symbols"])
+    bench = cfg["data"]["benchmark"]
+    kq, fq = [], []
+    hourly = {}
+    funding = {}
+    btc_hourly = load_symbol_klines(bench, cfg)
+    kq.append(quality_for_klines(bench, btc_hourly))
+    btc_funding = load_symbol_funding(bench, cfg)
+    fq.append(quality_for_funding(bench, btc_funding))
+    btc_daily = build_daily_from_hourly(btc_hourly)
+    btc_dir = attach_daily_direction(
+        btc_hourly[["open_time"]].copy(), btc_daily, cfg, prefix="btc_"
+    )[["open_time", "btc_direction"]]
+
+    master = None
+    for symbol in symbols:
+        kl = load_symbol_klines(symbol, cfg)
+        kq.append(quality_for_klines(symbol, kl))
+        fd = load_symbol_funding(symbol, cfg)
+        fq.append(quality_for_funding(symbol, fd))
+        funding[symbol] = fd
+        if kl.empty:
+            hourly[symbol] = kl
+            continue
+        feat = add_hourly_features(kl, cfg)
+        daily = build_daily_from_hourly(kl)
+        feat = attach_daily_direction(feat, daily, cfg, prefix="")
+        feat = feat.merge(btc_dir, on="open_time", how="left")
+        feat["btc_direction"] = feat["btc_direction"].fillna(0).astype(int)
+        hourly[symbol] = feat
+        idx = feat[["open_time"]].copy()
+        master = idx if master is None else master.merge(idx, on="open_time", how="outer")
+
+    if master is None:
+        master = btc_hourly[["open_time"]].copy()
+    master = master.sort_values("open_time").drop_duplicates().reset_index(drop=True)
+    return hourly, funding, master, kq, fq
+
+
+def write_quality_report(path: Path, kq: list[dict], fq: list[dict], cfg: dict) -> None:
+    lines = [
+        "# 数据质量",
+        "",
+        f"- 来源: {cfg['data']['base_url']} USDT-M",
+        f"- 区间: {cfg['data']['start']} 至 {cfg['data']['end']} （右开）",
+        "- 处理原则: 缺口、重复、零成交量只统计，不填充、不插值。",
+        "- 上市前缺失月归档记为未上市，不计入上市后缺口。",
+        "",
+        "## K 线",
+        "",
+        "| 品种 | 行数 | 起点 UTC | 终点 UTC | 重复时间戳 | 缺口段数 | 缺失根数 | 零成交量 | OHLC异常 |",
+        "|---|---:|---|---|---:|---:|---:|---:|---:|",
+    ]
+    for rec in kq:
+        lines.append(
+            f"| {rec['symbol']} | {rec['rows']} | {rec['first'] or '-'} | {rec['last'] or '-'} | "
+            f"{rec['duplicate_timestamps']} | {rec['gap_count']} | {rec['missing_bars']} | "
+            f"{rec['zero_volume']} | {rec['ohlc_invalid']} |"
+        )
+    lines += [
+        "",
+        "## 资金费",
+        "",
+        "| 品种 | 行数 | 重复时间戳 | 缺口段数 | 缺失结算次数 |",
+        "|---|---:|---:|---:|---:|",
+    ]
+    for rec in fq:
+        lines.append(
+            f"| {rec['symbol']} | {rec['rows']} | {rec['duplicate_timestamps']} | "
+            f"{rec['gap_count']} | {rec['missing_prints']} |"
+        )
+    lines += [
+        "",
+        "## 清洗记录",
+        "",
+        "- 资金费 `calc_time` 的毫秒抖动四舍五入到秒，不改费率。",
+        "- 日线仅在该 UTC 日拥有完整 24 根 1h 时视为收盘完成。",
+        "- 指标窗口若跨越小时缺口，该根不产生信号。",
+        "- 未做价格或成交量填充。",
+        "",
+    ]
+    path.write_text("\n".join(lines), encoding="utf-8")
